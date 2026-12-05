@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Adam to Jesus: The Genealogy of Jesus in One Line | VizBible</title>
+<meta name="description" content="Scroll through time from Adam to Jesus. Every life in the genealogies of Matthew 1 and Luke 3, with lifespans from Genesis, side branches and key events.">
+<link rel="canonical" href="https://vizbible.com/genealogy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VizBible">
+<meta property="og:title" content="From Adam to Jesus in a single line">
+<meta property="og:description" content="Scroll through time from Adam to Jesus. Every life in the genealogies of Matthew 1 and Luke 3, with lifespans from Genesis, side branches and key events.">
+<meta property="og:url" content="https://vizbible.com/genealogy.html">
+<meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://vizbible.com/assets/og/genealogy.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#11191e">
+<style>
+/* =========================================================
+   THEME
+   ========================================================= */
+:root{
+  /* VizBible palette (dark scheme of assets/site.css) */
+  --bg:#11191e; --panel:#1a252c; --line:#2e3d46;
+  --ink:#e8eef1; --dim:#9fb0ba; --faint:rgba(159,176,186,.6);
+  --accent:#5cc0dd; --accent-ink:#0d151a; --gold:#e3c15a;
+  --era:#b794f0;                       /* updated live by JS per era */
+  --serif:Palatino,"Palatino Linotype","Iowan Old Style",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --radius:12px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+body{background:radial-gradient(ellipse 90% 60% at 50% 0%,#16232a 0%,var(--bg) 65%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden}
+
+/* the whole timeline is drawn on one fixed canvas */
+#cv{position:fixed;inset:0;width:100%;height:100%;z-index:1;opacity:0;transition:opacity .4s linear}
+
+/* ---------- HUD: big year + era ---------- */
+.hud{position:fixed;top:0;left:0;right:0;z-index:5;text-align:center;padding-top:clamp(54px,7vh,64px);
+  pointer-events:none;opacity:0;transition:opacity .6s var(--ease)}
+.hud.show{opacity:1}
+.hud-src{margin-top:6px;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
+.hud-year{font-family:var(--sans);font-weight:300;font-size:clamp(2.6rem,9vw,5.2rem);letter-spacing:-.01em;
+  line-height:1;font-variant-numeric:tabular-nums;color:var(--ink);
+  text-shadow:0 0 24px rgba(232,238,241,.22),0 0 60px rgba(92,192,221,.08)}
+.hud-era{margin-top:12px;font-size:clamp(.68rem,1.6vw,.85rem);font-weight:600;letter-spacing:.42em;
+  text-transform:uppercase;color:var(--era);transition:color 1.2s var(--ease)}
+
+/* ---------- caption: event + reference ---------- */
+.cap{position:fixed;left:0;right:0;bottom:0;z-index:5;text-align:center;pointer-events:none;
+  padding:60px 18px clamp(18px,4vh,40px);background:linear-gradient(transparent,rgba(17,25,30,.92) 55%)}
+.cap-inner{max-width:640px;margin:0 auto;opacity:0;transform:translateY(8px);
+  transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.cap-inner.show{opacity:1;transform:none}
+.cap-text{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.2}
+.cap-ref{margin-top:10px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+/* ---------- tooltip for tapped names ---------- */
+.tt{position:fixed;z-index:8;max-width:250px;padding:12px 14px;border-radius:8px;pointer-events:none;
+  background:rgba(26,37,44,.97);border:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,.55);
+  opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.tt.show{opacity:1;transform:none}
+.tt b{display:block;font-family:var(--serif);font-weight:700;font-size:1.15rem}
+.tt span{display:block;margin-top:3px;font-size:.78rem;line-height:1.45;color:var(--dim)}
+.tt em{display:block;margin-top:6px;font-style:normal;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--era)}
+
+/* ---------- hero / finale / outro (normal page flow) ---------- */
+section,header{position:relative;z-index:3}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+.eyebrow{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);opacity:.85}
+.hero h1{margin-top:22px;font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,8vw,6rem);line-height:1}
+.hero h1 em{color:var(--gold)}
+.hero p{margin-top:22px;max-width:32rem;font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,2.2vw,1.3rem);line-height:1.5;color:var(--dim)}
+.src{margin-top:10px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
+.how{margin-top:34px;font-size:.72rem;line-height:1.8;letter-spacing:.08em;color:var(--dim)}
+.cue{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;
+  font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--faint)}
+.cue span{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:cue 2.4s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0);opacity:0}40%{opacity:1}100%{transform:scaleY(1);opacity:0}}
+
+#timeline{pointer-events:none}
+
+.finale{min-height:110vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 22px}
+.finale .yr{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.finale h2{margin-top:8px;font-family:var(--serif);font-weight:700;font-size:clamp(3.6rem,11vw,7.4rem);color:var(--gold);
+  text-shadow:0 0 30px rgba(227,193,90,.4),0 0 90px rgba(227,193,90,.18)}
+.verse{margin:26px auto 0;max-width:34rem;font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,2.4vw,1.4rem);line-height:1.55;opacity:.9}
+.verse cite{display:block;margin-top:8px;font-family:var(--sans);font-style:normal;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.outro{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 22px 80px}
+.sig{margin-top:40px;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--faint)}
+.note{margin-top:14px;max-width:32rem;font-size:.7rem;line-height:1.65;color:var(--faint)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1.4s var(--ease),transform 1.4s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+.topbar{position:fixed;top:0;left:0;right:0;z-index:7;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:10px 14px;pointer-events:none}
+.topbar>*{pointer-events:auto}
+.brand{font:700 18px/1 var(--serif);color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.brand span{color:var(--accent)}
+.seg{display:inline-flex;padding:3px;border-radius:999px;background:rgba(26,37,44,.9);border:1px solid var(--line);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.seg button{font:600 .74rem/1 var(--sans);letter-spacing:.02em;color:var(--dim);background:none;border:0;cursor:pointer;
+  padding:8px 13px;border-radius:999px;transition:background .3s,color .3s}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vbtn{display:inline-block;margin-top:26px;padding:11px 20px;border-radius:var(--radius);background:var(--accent);color:var(--accent-ink);
+  font:600 .9rem/1 var(--sans);text-decoration:none}
+@media (max-width:420px){.seg button{padding:7px 10px;font-size:.68rem}.brand{font-size:16px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<canvas id="cv" aria-hidden="true"></canvas>
+
+<div class="topbar">
+  <a class="brand" href="index.html" aria-label="VizBible home">Viz<span>Bible</span></a>
+  <div class="seg" role="group" aria-label="Which genealogy to follow">
+    <button type="button" data-m="matthew" aria-pressed="false" title="Matthew 1: through Solomon, the kings and Joseph">Matthew’s line</button>
+    <button type="button" data-m="luke" aria-pressed="true" title="Luke 3: through Nathan, Heli and Mary">Luke’s line</button>
+  </div>
+</div>
+
+<div class="hud" id="hud" aria-hidden="true">
+  <div class="hud-year" id="hudYear">4004 BCE</div>
+  <div class="hud-era" id="hudEra">Line of Seth</div>
+  <div class="hud-src" id="hudSrc">Luke 3:23–38</div>
+</div>
+
+<div class="cap" aria-live="polite">
+  <div class="cap-inner" id="cap"><div class="cap-text" id="capText"></div><div class="cap-ref" id="capRef"></div></div>
+</div>
+
+<div class="tt" id="tt" role="tooltip"><b></b><span></span><em></em></div>
+
+<header class="hero" id="hero">
+  <div class="eyebrow">A genealogy in light</div>
+  <h1>From Adam<br>to <em>Jesus</em></h1>
+  <p>“…which was the son of Adam, which was the son of God.”</p>
+  <div class="src">Luke 3:23–38</div>
+  <div class="how">Every line is a life. Scroll down to move through time.<br>The centre line is the line to Jesus. Tap a name to learn more.<br>
+  Switch between <b>Matthew’s line</b> (through Solomon to Joseph) and <b>Luke’s line</b> (through Nathan and Heli) at the top.</div>
+  <div class="cue" aria-hidden="true">Scroll<span></span></div>
+</header>
+
+<!-- tall, empty section: its scroll distance drives the timeline -->
+<section id="timeline" aria-label="Timeline">
+  <ol class="sr-only" id="srList"></ol>
+</section>
+
+<section class="finale" id="finale">
+  <div class="reveal">
+    <div class="yr">c. 4 BCE</div>
+    <h2>Jesus</h2>
+    <blockquote class="verse">“Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ.”<cite>Galatians 3:16</cite></blockquote>
+    <blockquote class="verse">“But when the fulness of the time was come, God sent forth his Son, made of a woman…”<cite>Galatians 4:4</cite></blockquote>
+  </div>
+</section>
+
+<section class="outro">
+  <div class="reveal">
+    <blockquote class="verse">“And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.”<cite>Genesis 3:15</cite></blockquote>
+    <div class="sig">One line · Luke 3:23–38 · Matthew 1:1–17</div>
+    <a class="vbtn" href="index.html">More on VizBible</a>
+    <p class="note">Years follow a traditional (Ussher-style) chronology built from the ages in Genesis. After Jacob, Scripture gives names rather than ages, so later dates and lifespans are estimates. Faint lines stand for the unnamed “sons and daughters”; they are illustrative, not data. Scripture quoted from the King James Version.</p>
+  </div>
+</section>
+
+<script>
+/* =========================================================
+   1. TIME WARP
+   Each era gets its own scroll speed (px per year), so the long
+   pre-Flood lives and the dense later generations both read well.
+   ========================================================= */
+const SEG = [[4004,1.7],[2348,3.0],[1996,4.2],[1755,2.3],[1085,3.0],[586,3.4],[4,0]];
+const KW = []; let acc = 0;
+for (let i=0;i<SEG.length-1;i++){
+  const [t0,s]=SEG[i], t1=SEG[i+1][0];
+  KW.push({t0,t1,s,w0:acc}); acc += (t0-t1)*s;
+}
+const WTOT = acc, WEND = acc + 60;   // a little past the birth, so Mary steps aside
+const W = t => {                       // year (BCE) -> distance
+  if (t >= 4004) return -(t-4004)*1.7;
+  for (const k of KW) if (t >= k.t1) return k.w0 + (k.t0-t)*k.s;
+  return WTOT + (4-t)*3.4;
+};
+const T = w => {                       // distance -> year (BCE)
+  for (const k of KW){ const w1 = k.w0+(k.t0-k.t1)*k.s; if (w <= w1) return k.t0-(w-k.w0)/k.s; }
+  return 4;
+};
+
+/* =========================================================
+   2. ERAS — headline label + colour
+   ========================================================= */
+const ERAS = [
+  {t:99999,name:'Line of Seth',  c:[183,148,240]},   // --j7
+  {t:2348, name:'Line of Shem',  c:[44,195,174]},    // --j1
+  {t:1755, name:'Tribe of Judah',c:[255,122,107]},   // --j4
+  {t:1085, name:'House of David',c:[227,193,90]},    // --j5 / gold
+  {t:586,  name:'Exile and Return',c:[124,155,255]}, // --j2
+];
+const eraAt = t => { let e = ERAS[0]; for (const E of ERAS) if (t <= E.t) e = E; return e; };
+
+/* =========================================================
+   3. PEOPLE
+   P(id, name, parentId, birth BCE, lifespan, options)
+   main  : on Luke's line (takes the centre lane)
+   est   : birth/lifespan estimated (no age shown)
+   others: number of unnamed "sons and daughters" lines to spawn
+   ========================================================= */
+const PEOPLE = [], byId = {};
+function P(id,name,par,birth,life,o={}){
+  const p = {id,name,par:par?byId[par]:null,birth,life,death:birth-life,...o};
+  PEOPLE.push(p); byId[id]=p; return p;
+}
+const M = {main:1};
+
+/* — Adam to Noah (Genesis 5) — */
+P('adam','Adam',null,4004,930,{...M,ref:'Genesis 5:5',rel:'The first man, formed of the dust',others:2});
+P('cain','Cain','adam',4003,730,{est:1,ref:'Genesis 4:1',rel:'Firstborn of Adam and Eve',others:3});
+P('abel','Abel','adam',4002,127,{est:1,ref:'Genesis 4:2, 8',rel:'Keeper of sheep; slain by Cain',deathTxt:'slain'});
+P('seth','Seth','adam',3874,912,{...M,ref:'Genesis 4:25; 5:8',others:2});
+P('enosh','Enosh','seth',3769,905,{...M,ref:'Genesis 4:26; 5:11',others:2});
+P('kenan','Kenan','enosh',3679,910,{...M,ref:'Genesis 5:14',others:2});
+P('mahalalel','Mahalalel','kenan',3609,895,{...M,ref:'Genesis 5:17',others:2});
+P('jared','Jared','mahalalel',3544,962,{...M,ref:'Genesis 5:20',others:2});
+P('enoch','Enoch','jared',3382,365,{...M,ref:'Genesis 5:24',rel:'Walked with God; God took him',deathTxt:'taken',others:2});
+P('methuselah','Methuselah','enoch',3317,969,{...M,ref:'Genesis 5:27',rel:'The longest life recorded',others:2});
+P('lamech','Lamech','methuselah',3130,777,{...M,ref:'Genesis 5:31',others:2});
+P('noah','Noah','lamech',2948,950,{...M,ref:'Genesis 9:29',rel:'Found grace in the eyes of the LORD'});
+/* — Noah's sons — */
+P('japheth','Japheth','noah',2448,500,{est:1,era:1,ref:'Genesis 10:2',others:3});
+P('ham','Ham','noah',2447,500,{est:1,era:1,ref:'Genesis 10:6',others:3});
+P('shem','Shem','noah',2446,600,{...M,era:1,ref:'Genesis 11:10–11',others:2});
+/* — Shem to Terah (Genesis 11; Cainan from Luke 3:36) — */
+P('arphaxad','Arphaxad','shem',2346,438,{...M,ref:'Genesis 11:12–13',rel:'Born two years after the Flood',others:2});
+P('cainan','Cainan','arphaxad',2329,430,{...M,est:1,ref:'Luke 3:36',rel:'Named by Luke (as in the Greek Old Testament); not in Genesis 11'});
+P('shelah','Shelah','cainan',2311,433,{...M,ref:'Genesis 11:14–15',others:2});
+P('eber','Eber','shelah',2281,464,{...M,ref:'Genesis 11:16–17',others:2});
+P('peleg','Peleg','eber',2247,239,{...M,ref:'Genesis 10:25; 11:19',rel:'In his days the earth was divided',others:2});
+P('reu','Reu','peleg',2217,239,{...M,ref:'Genesis 11:20–21',others:2});
+P('serug','Serug','reu',2185,230,{...M,ref:'Genesis 11:22–23',others:2});
+P('nahor','Nahor','serug',2155,148,{...M,ref:'Genesis 11:24–25',others:2});
+P('terah','Terah','nahor',2126,205,{...M,ref:'Genesis 11:32'});
+P('haran','Haran','terah',2124,130,{est:1,ref:'Genesis 11:27–28',rel:'Brother of Abram; died in Ur'});
+P('nahor2','Nahor','terah',2120,160,{est:1,ref:'Genesis 22:20–23',rel:'Brother of Abram; grandfather of Rebekah',others:2});
+P('lot','Lot','haran',2000,150,{est:1,ref:'Genesis 11:27',others:2});
+/* — Patriarchs — */
+P('abraham','Abraham','terah',1996,175,{...M,ref:'Genesis 25:7',rel:'“In thee shall all families of the earth be blessed”',others:4});
+P('ishmael','Ishmael','abraham',1910,137,{ref:'Genesis 25:17',rel:'Son of Abraham by Hagar',others:3});
+P('isaac','Isaac','abraham',1896,180,{...M,ref:'Genesis 35:28',rel:'The son of promise'});
+P('esau','Esau','isaac',1836,120,{est:1,ref:'Genesis 25:25; 36:43',rel:'Twin of Jacob; father of Edom',others:3});
+P('jacob','Jacob','isaac',1836,147,{...M,ref:'Genesis 47:28',rel:'Named Israel'});
+/* Jacob's sons (birth years estimated within Genesis 29–35) */
+P('reuben','Reuben','jacob',1758,120,{est:1,ref:'Genesis 29:32',others:1});
+P('simeon','Simeon','jacob',1757,120,{est:1,ref:'Genesis 29:33',others:1});
+P('levi','Levi','jacob',1756,137,{ref:'Exodus 6:16',rel:'Father of the priestly tribe'});
+P('judah','Judah','jacob',1755,120,{...M,est:1,ref:'Genesis 29:35; 49:10',rel:'“The sceptre shall not depart from Judah”'});
+P('dan','Dan','jacob',1754,120,{est:1,ref:'Genesis 30:6',others:1});
+P('naphtali','Naphtali','jacob',1753,120,{est:1,ref:'Genesis 30:8'});
+P('gad','Gad','jacob',1752,120,{est:1,ref:'Genesis 30:11',others:1});
+P('asher','Asher','jacob',1751,120,{est:1,ref:'Genesis 30:13'});
+P('issachar','Issachar','jacob',1750,120,{est:1,ref:'Genesis 30:18',others:1});
+P('zebulun','Zebulun','jacob',1749,120,{est:1,ref:'Genesis 30:20'});
+P('joseph','Joseph','jacob',1745,110,{ref:'Genesis 50:26',rel:'Son of Rachel; ruler in Egypt',others:2});
+P('benjamin','Benjamin','jacob',1729,120,{est:1,ref:'Genesis 35:18',others:1});
+/* Levi to Moses */
+P('kohath','Kohath','levi',1720,133,{ref:'Exodus 6:18'});
+P('amram','Amram','kohath',1650,137,{ref:'Exodus 6:20'});
+P('miriam','Miriam','amram',1580,125,{est:1,ref:'Numbers 26:59',rel:'Daughter of Amram; the prophetess'});
+P('aaron','Aaron','amram',1574,123,{ref:'Numbers 33:39',rel:'The first high priest'});
+P('moses','Moses','amram',1571,120,{ref:'Deuteronomy 34:7',rel:'Led Israel out of Egypt'});
+/* — Judah to David (names, not ages: Ruth 4:18–22) — */
+P('zerah','Zerah','judah',1735,120,{est:1,ref:'Genesis 38:30',rel:'Twin of Perez',others:1});
+P('perez','Perez','judah',1735,130,{...M,est:1,ref:'Genesis 38:29 · Ruth 4:18'});
+P('hezron','Hezron','perez',1712,130,{...M,est:1,ref:'Genesis 46:12 · Ruth 4:18',others:1});
+P('ram','Ram','hezron',1640,130,{...M,est:1,ref:'Ruth 4:19'});
+P('amminadab','Amminadab','ram',1572,130,{...M,est:1,ref:'Ruth 4:19',others:1});
+P('nahshon','Nahshon','amminadab',1530,130,{...M,est:1,ref:'Numbers 2:3 · Ruth 4:20',rel:'Captain of Judah in the wilderness'});
+P('salmon','Salmon','nahshon',1460,130,{...M,est:1,ref:'Ruth 4:20 · Matthew 1:5',rel:'Husband of Rahab',others:1});
+P('boaz','Boaz','salmon',1340,130,{...M,est:1,ref:'Ruth 4:13, 21',rel:'Kinsman-redeemer of Ruth'});
+P('obed','Obed','boaz',1240,130,{...M,est:1,ref:'Ruth 4:17'});
+P('jesse','Jesse','obed',1150,110,{...M,est:1,ref:'Ruth 4:22 · Isaiah 11:1'});
+P('eliab','Eliab','jesse',1112,80,{est:1,ref:'1 Samuel 16:6',rel:'Eldest brother of David'});
+P('abinadab','Abinadab','jesse',1108,80,{est:1,ref:'1 Samuel 16:8'});
+P('shimma','Shimma','jesse',1104,80,{est:1,ref:'1 Chronicles 2:13'});
+P('david','David','jesse',1085,70,{...M,ref:'2 Samuel 5:4',rel:'“I will set up thy seed after thee…”'});
+/* David's sons and Matthew's royal line */
+P('amnon','Amnon','david',1052,22,{est:1,ref:'2 Samuel 3:2'});
+P('absalom','Absalom','david',1049,27,{est:1,ref:'2 Samuel 3:3'});
+P('nathan','Nathan','david',1040,70,{...M,est:1,ref:'Luke 3:31 · 2 Samuel 5:14',rel:'Luke follows Nathan, brother of Solomon'});
+P('solomon','Solomon','david',1033,58,{est:1,ref:'Matthew 1:6',rel:'King; the royal line of Matthew 1'});
+const MATT = (id,name,par,b,l,ref) => P(id,name,par,b,l,{est:1,ref,rel:'Royal line in Matthew 1'});
+MATT('rehoboam','Rehoboam','solomon',1016,58,'Matthew 1:7');
+MATT('abijah','Abijah','rehoboam',990,37,'Matthew 1:7');
+MATT('asa','Asa','abijah',970,56,'Matthew 1:7');
+MATT('jehoshaphat','Jehoshaphat','asa',949,60,'Matthew 1:8');
+MATT('joram','Joram','jehoshaphat',921,40,'Matthew 1:8');
+MATT('uzziah','Uzziah','joram',826,68,'Matthew 1:8');
+MATT('jotham','Jotham','uzziah',783,41,'Matthew 1:9');
+MATT('ahaz','Ahaz','jotham',762,36,'Matthew 1:9');
+MATT('hezekiah','Hezekiah','ahaz',751,54,'Matthew 1:9');
+MATT('manasseh','Manasseh','hezekiah',709,67,'Matthew 1:10');
+MATT('amon','Amon','manasseh',664,24,'Matthew 1:10');
+MATT('josiah','Josiah','amon',648,39,'Matthew 1:10');
+MATT('jeconiah','Jeconiah','josiah',616,58,'Matthew 1:11–12');
+
+/* — Luke-only names, Nathan → Neri (Luke 3:27–31) — */
+const LUKE_A = [['Mattatha',31],['Menan',31],['Melea',31],['Eliakim',30],['Jonan',30],['Joseph',30],['Juda',30],['Simeon',30],
+  ['Levi',29],['Matthat',29],['Jorim',29],['Eliezer',29],['Jose',29],['Er',28],['Elmodam',28],['Cosam',28],['Addi',28],['Melchi',28],['Neri',27]];
+let prev='nathan';
+LUKE_A.forEach(([n,v],i)=>{ const id='la'+i; P(id,n,prev,1040-(i+1)*22,70,{...M,est:1,luke:1,ref:`Luke 3:${v}`,others:i%3===0?1:0}); prev=id; });
+P('shealtiel','Shealtiel',prev,600,70,{...M,est:1,ref:'Luke 3:27 · Matthew 1:12',rel:'Son of Neri in Luke; listed after Jeconiah in Matthew'});
+P('zerubbabel','Zerubbabel','shealtiel',565,70,{...M,est:1,ref:'Ezra 3:8 · Haggai 2:23',rel:'Led the return from exile',others:1});
+/* Matthew's line from Zerubbabel to Joseph */
+const MJ = [['Abiud',530],['Eliakim',475],['Azor',420],['Sadoc',365],['Achim',310],['Eliud',255],['Eleazar',200],['Matthan',145],['Jacob',90]];
+prev='zerubbabel';
+MJ.forEach(([n,b],i)=>{ const id='mj'+i; P(id,n,prev,b,75,{est:1,ref:'Matthew 1:13–16',rel:'Matthew’s line to Joseph'}); prev=id; });
+P('josephH','Joseph',prev,35,75,{est:1,ref:'Matthew 1:16',rel:'Son of Jacob in Matthew; husband of Mary'});
+/* — Luke-only names, Rhesa → Matthat (Luke 3:23–27) — */
+const LUKE_B = [['Rhesa',27],['Joanna',27],['Juda',26],['Joseph',26],['Semei',26],['Mattathias',26],['Maath',26],['Nagge',25],
+  ['Esli',25],['Naum',25],['Amos',25],['Mattathias',25],['Joseph',24],['Janna',24],['Melchi',24],['Levi',24],['Matthat',24]];
+prev='zerubbabel';
+LUKE_B.forEach(([n,v],i)=>{ const id='lb'+i; P(id,n,prev,Math.round(565-(i+1)*28.6),70,{...M,est:1,luke:1,ref:`Luke 3:${v}`,others:i%3===1?1:0}); prev=id; });
+P('heli','Heli',prev,50,70,{...M,est:1,ref:'Luke 3:23',rel:'“…being (as was supposed) the son of Joseph, which was the son of Heli”'});
+P('mary','Mary','heli',20,70,{...M,est:1,ref:'Luke 1:27, 31',rel:'Mother of Jesus. Many read Luke’s line as Mary’s, through Heli'});
+P('jesus','Jesus','mary',4,0,{...M,ref:'Luke 2:7',rel:'The promised seed',alive:1});
+
+PEOPLE.forEach(p=>{ if (p.alive || p.death < 4) p.death = -100; });   // alive at the end of the timeline
+PEOPLE.sort((a,b)=>b.birth-a.birth);
+
+/* =========================================================
+   3b. TWO GENEALOGIES
+   Up to David both lines are the same. After David:
+   Luke 3   — Nathan … Neri, Shealtiel, Zerubbabel, Rhesa … Heli, Mary, Jesus
+   Matthew 1 — Solomon, the kings … Jeconiah, Shealtiel, Zerubbabel, Abiud … Jacob, Joseph, Jesus
+   ========================================================= */
+const LUKE_SET = new Set(['nathan','shealtiel','zerubbabel','heli','mary','jesus',
+  ...LUKE_A.map((_,i)=>'la'+i), ...LUKE_B.map((_,i)=>'lb'+i)]);
+const MATT_SET = new Set(['solomon','rehoboam','abijah','asa','jehoshaphat','joram','uzziah','jotham','ahaz','hezekiah',
+  'manasseh','amon','josiah','jeconiah','shealtiel','zerubbabel','josephH','jesus', ...MJ.map((_,i)=>'mj'+i)]);
+let MODE = (location.hash === '#matthew') ? 'matthew' : 'luke';
+let MAINS = [];
+function applyMode(){
+  const set = MODE==='luke' ? LUKE_SET : MATT_SET;
+  PEOPLE.forEach(p=>{ if (p.birth < 1085) p.main = set.has(p.id) ? 1 : 0; });
+  byId.shealtiel.par = MODE==='luke' ? byId['la'+(LUKE_A.length-1)] : byId.jeconiah;   // Luke 3:27 vs Matthew 1:12
+  byId.jesus.par     = MODE==='luke' ? byId.mary : byId.josephH;                      // Luke 3:23 vs Matthew 1:16
+  MAINS = PEOPLE.filter(p=>p.main);
+}
+applyMode();
+
+/* =========================================================
+   4. CAPTIONS (year → text, reference)
+   ========================================================= */
+const CAPS = [
+ [4004,'God forms Adam from the dust of the ground','Genesis 2:7'],
+ [3875,'Abel is slain by his brother','Genesis 4:8'],
+ [3874,'Seth: “another seed instead of Abel”','Genesis 4:25'],
+ [3769,'Men begin to call upon the name of the LORD','Genesis 4:26'],
+ [3317,'Methuselah is born','Genesis 5:21'],
+ [3074,'Adam dies, aged 930','Genesis 5:5'],
+ [3017,'“Enoch walked with God: and he was not; for God took him”','Genesis 5:24'],
+ [2948,'Noah is born','Genesis 5:28–29'],
+ [2348,'The Flood: eight souls are saved','Genesis 7:23 · 1 Peter 3:20'],
+ [2247,'“In his days was the earth divided”','Genesis 10:25'],
+ [1998,'Noah dies, aged 950','Genesis 9:29'],
+ [1996,'Abram is born','Genesis 11:26','luke'],
+ [1996,'Abram is born; Matthew’s genealogy begins with him','Matthew 1:2','matthew'],
+ [1921,'God calls Abram: “in thee shall all families of the earth be blessed”','Genesis 12:1–3'],
+ [1896,'Isaac, the son of promise, is born','Genesis 21:1–3'],
+ [1846,'Shem dies, aged 600','Genesis 11:10–11'],
+ [1836,'Jacob and Esau are born','Genesis 25:24–26'],
+ [1755,'Judah is born','Genesis 29:35'],
+ [1706,'Jacob’s family goes down into Egypt','Genesis 46:6–7'],
+ [1690,'From here Scripture records names, not ages','Ruth 4:18–22'],
+ [1491,'The Exodus: Israel brought out of Egypt','Exodus 12:41'],
+ [1451,'Israel crosses the Jordan into the land','Joshua 3:17'],
+ [1340,'Boaz, kinsman-redeemer of Ruth','Ruth 4:13'],
+ [1085,'David is born','Ruth 4:22'],
+ [1055,'David becomes king','2 Samuel 5:4'],
+ [1040,'Luke follows Nathan, not Solomon','Luke 3:31','luke'],
+ [1015,'Solomon reigns; Matthew traces the royal line','Matthew 1:6–7','luke'],
+ [1033,'Matthew follows Solomon and the kings of Judah','Matthew 1:6–7','matthew'],
+ [1015,'Solomon becomes king','1 Kings 2:12','matthew'],
+ [826,'Matthew passes over three kings between Joram and Uzziah','Matthew 1:8 · 1 Chronicles 3:11–12','matthew'],
+ [648,'Josiah becomes king at eight years old','2 Kings 22:1','matthew'],
+ [588,'Jerusalem falls; Judah goes into exile','2 Kings 25:8–11'],
+ [600,'Jeconiah begat Salathiel','Matthew 1:12','matthew'],
+ [536,'Zerubbabel leads the return from exile','Ezra 2:1–2; 3:8'],
+ [420,'Luke keeps every name through the silent centuries','Luke 3:23–27','luke'],
+ [50,'Heli: “…the son of Joseph, which was the son of Heli”','Luke 3:23','luke'],
+ [20,'Mary of Nazareth','Luke 1:26–27','luke'],
+ [420,'Fourteen generations, three times over','Matthew 1:17','matthew'],
+ [35,'Joseph, “the husband of Mary, of whom was born Jesus”','Matthew 1:16','matthew'],
+ [4,'Jesus is born','Luke 2:7'],
+];
+CAPS.sort((a,b)=>b[0]-a[0]);
+const EVENTS = [[2348,'Flood'],[1491,'Exodus'],[588,'Exile']];
+
+/* =========================================================
+   5. LAYOUT — lanes, branch curves, faint "sons and daughters"
+   ========================================================= */
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const ease = f => f*f*(3-2*f);
+function xAt(p,w){
+  const k=p.keys; let x=k[0].x;
+  for (let i=1;i<k.length;i++){
+    if (w < k[i].w) break;
+    x += (k[i].x-x)*ease(Math.min(1,(w-k[i].w)/p.T));
+  }
+  return x;
+}
+const lifespanAt = t => t>2348 ? 600+Math.random()*350 : t>2000 ? 200+Math.random()*250 : t>1700 ? 110+Math.random()*70 : 50+Math.random()*40;
+
+let vw=0, vh=0, dpr=1, cx=0, rowY=0, mob=false, FAINT=[];
+
+function build(){
+  vw=innerWidth; vh=innerHeight; mob=vw<=760; cx=vw/2; rowY=Math.round(vh*(mob?.56:.58));
+  const half = Math.min(cx-12, 720), laneW = mob?27:50, NL = Math.floor((half-10)/laneW);
+  const laneX = l => l*laneW;
+  const free = {}; for (let l=-NL;l<=NL;l++) free[l]=-1e9;
+  let flip = 1;
+  function alloc(pref, wb, we){
+    let best=null, bd=1e9;
+    for (let l=-NL;l<=NL;l++){
+      if (l===0 || free[l] > wb-8) continue;
+      const d = Math.abs(l-pref) + (Math.sign(l)===flip?0:.5);
+      if (d<bd){bd=d;best=l;}
+    }
+    if (best===null){ best = flip*NL; }               // crowded: overlap at the edge
+    flip=-flip; free[best]=we+16; return best;
+  }
+
+  /* named people, in order of birth */
+  PEOPLE.forEach(p=>{
+    p.wb=W(p.birth); p.we=W(p.death); p.T=48; p.keys=[];
+    const c = (p.era!=null?ERAS[p.era]:eraAt(p.birth)).c; p.c=c;
+    if (p.main){
+      if (p.par){ // father steps aside: his line curves out of the centre
+        const l = alloc(0,p.wb,p.par.we);
+        p.par.keys.push({w:p.wb,x:laneX(l)});
+      }
+      p.keys.push({w:p.wb,x:0});
+    } else {
+      const px = xAt(p.par,p.wb);
+      p.keys.push({w:p.wb,x:px});
+      const l = alloc(Math.round(px/laneW)||1,p.wb,p.we);
+      p.keys.push({w:p.wb,x:laneX(l)});
+    }
+  });
+
+  /* faint, unnamed descendants (deterministic) */
+  const R = rng(7); const rr = () => R();
+  const saved = Math.random; Math.random = rr;
+  FAINT=[]; let budget = 520;
+  function spawn(par, depth){
+    if (budget<=0) return;
+    const birth = par.birth - (0.12+0.7*rr())*Math.max(30,(par.birth-par.death));
+    if (birth < 8) return;
+    let death = birth - lifespanAt(birth);
+    if (birth > 2348 && death < 2348) death = 2348;    // the Flood ends every line but Noah's household
+    if (death < 4) death = -100;
+    const f = {faint:1,par,birth,death,wb:W(birth),we:W(death),T:150,keys:[]};
+    f.keys.push({w:f.wb,x:xAt(par,f.wb)});
+    let w=f.wb;
+    while (w < f.we){ f.keys.push({w,x:(rr()*2-1)*half*.96}); w += 140+rr()*420; }
+    FAINT.push(f); budget--;
+    const maxD = birth>2348?2:1;
+    if (depth<maxD){ const n = 1+Math.floor(rr()*2.4); for (let i=0;i<n;i++) spawn(f,depth+1); }
+  }
+  PEOPLE.forEach(p=>{ for (let i=0;i<(p.others||0);i++) spawn(p,0); });
+  Math.random = saved;
+
+  /* pre-built paths (x relative to centre, y = warped distance) */
+  const mk = (p,step) => {
+    const path = new Path2D(), end = Math.min(p.we, WEND);
+    for (let w=p.wb, first=true; ; w+=step){
+      const ww = Math.min(w,end), x = xAt(p,ww);
+      first ? path.moveTo(x,ww) : path.lineTo(x,ww); first=false;
+      if (ww>=end) break;
+    }
+    return path;
+  };
+  PEOPLE.forEach(p=>{ p.path = mk(p,5); p.bx = p.par?xAt(p.par,p.wb):0; p.dx = xAt(p,p.we); });
+  FAINT.forEach(f=>{ f.path = mk(f,9); });
+
+  /* canvas size */
+  dpr = Math.min(2, devicePixelRatio||1);
+  cv.width = vw*dpr; cv.height = vh*dpr;
+  timeline.style.height = (WEND + vh) + 'px';
+  last = -1;
+}
+
+/* =========================================================
+   6. DRAW
+   ========================================================= */
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d'),
+      timeline = document.getElementById('timeline'),
+      hud = document.getElementById('hud'), hudYear = document.getElementById('hudYear'), hudEra = document.getElementById('hudEra'),
+      cap = document.getElementById('cap'), capText = document.getElementById('capText'), capRef = document.getElementById('capRef'),
+      tt = document.getElementById('tt');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rgba = (c,a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
+let cur = 0, last = -1, hits = [];
+
+function setFont(size,weight=500,spacing=1.2){
+  ctx.font = `${weight} ${size}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`;
+  if ('letterSpacing' in ctx) ctx.letterSpacing = spacing+'px';
+}
+
+function draw(){
+  const tNow = T(cur), era = eraAt(tNow);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.clearRect(0,0,vw,vh);
+  const wMin = cur - rowY - 60;
+
+  /* ---- the past: everything above the "now" row ---- */
+  ctx.save();
+  ctx.beginPath(); ctx.rect(0,0,vw,rowY); ctx.clip();
+  ctx.translate(cx, rowY-cur);
+
+  // faint web of unnamed lives
+  ctx.lineWidth = .7; ctx.strokeStyle = 'rgba(159,176,186,.16)';
+  for (const f of FAINT) if (f.we>=wMin && f.wb<=cur) ctx.stroke(f.path);
+
+  // event lines (Flood, Exodus, Exile)
+  setFont(mob?9:10,500,4);
+  for (const [y,label] of EVENTS){
+    const w = W(y); if (w<wMin || w>cur) continue;
+    ctx.strokeStyle='rgba(159,176,186,.3)'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(-cx,w); ctx.lineTo(vw-cx,w); ctx.stroke();
+    ctx.fillStyle='rgba(159,176,186,.7)'; ctx.fillText(label.toUpperCase(), -cx+14, w-8);
+  }
+
+  // named lives
+  ctx.lineWidth = mob?1.2:1.4;
+  for (const p of PEOPLE){
+    if (p.we<wMin || p.wb>cur) continue;
+    ctx.strokeStyle = rgba(p.c, p.main?.9:.62);
+    ctx.stroke(p.path);
+  }
+
+  // the centre line (Luke's line) — glowing
+  const y0 = Math.max(0,wMin);
+  if (cur>0){
+    ctx.strokeStyle = rgba(era.c,.18); ctx.lineWidth = 9;
+    ctx.beginPath(); ctx.moveTo(0,y0); ctx.lineTo(0,cur); ctx.stroke();
+    ctx.strokeStyle = 'rgba(240,246,248,.95)'; ctx.lineWidth = 2;
+    ctx.shadowColor = rgba(era.c,.9); ctx.shadowBlur = 10;
+    ctx.beginPath(); ctx.moveTo(0,y0); ctx.lineTo(0,cur); ctx.stroke();
+    ctx.shadowBlur = 0;
+  }
+
+  // birth points and death labels
+  setFont(mob?8.5:10,500,1.2);
+  for (const p of PEOPLE){
+    if (p.par && p.wb>=wMin && p.wb<=cur){
+      ctx.fillStyle = rgba(p.c,.9); ctx.beginPath(); ctx.arc(p.bx,p.wb,p.main?2.6:2,0,6.283); ctx.fill();
+    }
+    if (p.death>4 && p.we>=wMin && p.we<=cur){
+      ctx.fillStyle = rgba(p.c,.8); ctx.beginPath(); ctx.arc(p.dx,p.we,2.2,0,6.283); ctx.fill();
+      const txt = p.name.toUpperCase() + (p.deathTxt ? ' · '+p.deathTxt.toUpperCase() : p.est ? '' : '  † '+p.life);
+      ctx.fillStyle = 'rgba(159,176,186,.75)';
+      const tw = ctx.measureText(txt).width;
+      const tx = p.dx > vw/2-cx-tw-20 ? p.dx-8-tw : p.dx+8;
+      ctx.fillText(txt, tx, p.we+4);
+    }
+  }
+  ctx.restore();
+
+  /* fade the distant past upward */
+  const g = ctx.createLinearGradient(0,0,0,rowY);
+  g.addColorStop(0,'rgba(17,25,30,.96)'); g.addColorStop(.42,'rgba(17,25,30,.55)'); g.addColorStop(.85,'rgba(17,25,30,0)');
+  ctx.fillStyle = g; ctx.fillRect(0,0,vw,rowY);
+
+  /* ---- the "now" row ---- */
+  hits = [];
+  // faint lives alive now
+  ctx.fillStyle = 'rgba(159,176,186,.45)';
+  for (const f of FAINT) if (f.wb<=cur && f.we>=cur){
+    const x = cx + xAt(f,cur); ctx.fillRect(x-1,rowY-1,2,2);
+  }
+  // named lives alive now
+  const alive = PEOPLE.filter(p=>p.wb<=cur && p.we>=cur);
+  const holder = MAINS.filter(p=>p.wb<=cur).pop();
+  for (const p of alive){
+    const x = cx + xAt(p,cur); p.nx = x;
+    ctx.fillStyle = 'rgba(17,25,30,1)'; ctx.beginPath(); ctx.arc(x,rowY,p===holder?0:5,0,6.283); ctx.fill();
+    ctx.strokeStyle = rgba(p.c,.55); ctx.lineWidth=1; ctx.beginPath(); ctx.arc(x,rowY,5,0,6.283); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x,rowY,2.4,0,6.283); ctx.fill();
+  }
+  // the current holder of the line
+  if (holder){
+    const halo = ctx.createRadialGradient(cx,rowY,0,cx,rowY,46);
+    halo.addColorStop(0,rgba(era.c,.45)); halo.addColorStop(1,rgba(era.c,0));
+    ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(cx,rowY,46,0,6.283); ctx.fill();
+    ctx.fillStyle = rgba(era.c,.25); ctx.beginPath(); ctx.arc(cx,rowY,11,0,6.283); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.shadowColor='#fff'; ctx.shadowBlur=14;
+    ctx.beginPath(); ctx.arc(cx,rowY,5.5,0,6.283); ctx.fill(); ctx.shadowBlur=0;
+  }
+
+  // labels below the row, stacked so they never collide
+  const ROWS = mob ? [30,54,76,98,120] : [36,62,86,110,134];
+  const used = ROWS.map(()=>[]);
+  const order = alive.slice().sort((a,b)=>(b===holder)-(a===holder) || ((b.main?1:0)-(a.main?1:0)) || ((a.est?1:0)-(b.est?1:0)) || (b.birth-a.birth));
+  let shown = 0; const queue = [];
+  for (const p of order){
+    if (shown >= (mob?9:16)) break;
+    const isH = p===holder;
+    const age = Math.max(0,Math.floor(p.birth-tNow));
+    const name = p.name.toUpperCase(), ageTxt = p.est && !isH ? '' : (p.est ? '' : String(age));
+    setFont(isH?(mob?15:19):(mob?10:12), isH?600:500, isH?1.6:1.3);
+    const label = ageTxt ? `${name}  ${ageTxt}` : name;
+    const w = ctx.measureText(label).width;
+    let lx = Math.max(10, Math.min(vw-10-w, p.nx - w/2));
+    for (let r = isH?0:1; r<ROWS.length; r++){
+      if (used[r].some(([a,b])=>lx < b+12 && lx+w > a-12)) continue;
+      used[r].push([lx,lx+w]);
+      const ly = rowY + ROWS[r];
+      queue.push({p,isH,name,ageTxt,lx,ly,w});
+      hits.push({x:lx-6,y:ly-18,w:w+12,h:26,p});
+      shown++; break;
+    }
+    hits.push({x:p.nx-12,y:rowY-12,w:24,h:24,p});
+  }
+
+  // leaders first, then names on a soft dark backing so lines never cross text
+  ctx.strokeStyle = 'rgba(159,176,186,.25)'; ctx.lineWidth = 1;
+  for (const q of queue){ ctx.beginPath(); ctx.moveTo(q.p.nx,rowY+7); ctx.lineTo(q.p.nx,q.ly-(q.isH?18:12)); ctx.stroke(); }
+  for (const q of queue){
+    setFont(q.isH?(mob?15:19):(mob?10:12), q.isH?600:500, q.isH?1.6:1.3);
+    ctx.fillStyle = 'rgba(17,25,30,.85)'; ctx.fillRect(q.lx-5, q.ly-(q.isH?17:12), q.w+10, q.isH?23:17);
+    ctx.fillStyle = q.isH ? rgba(era.c,1) : 'rgba(232,238,241,.68)';
+    if (q.isH){ ctx.shadowColor = rgba(era.c,.6); ctx.shadowBlur = 12; }
+    ctx.fillText(q.name, q.lx, q.ly); ctx.shadowBlur = 0;
+    if (q.ageTxt){
+      const nw = ctx.measureText(q.name+'  ').width;
+      ctx.fillStyle = q.isH ? 'rgba(255,255,255,.85)' : 'rgba(159,176,186,.7)';
+      ctx.fillText(q.ageTxt, q.lx+nw, q.ly);
+    }
+  }
+
+  /* HUD + caption */
+  const yr = Math.max(4,Math.round(tNow));
+  hudYear.textContent = (tNow < 1700 ? 'c. ' : '') + yr + ' BCE';
+  if (hudEra.textContent !== era.name){ hudEra.textContent = era.name; document.documentElement.style.setProperty('--era', rgba(era.c,1)); }
+  let c=null; for (const C of CAPS) if ((!C[3] || C[3]===MODE) && C[0] >= tNow - .5) c=C;
+  const showCap = c && (cur - W(c[0]) < (mob?300:360));
+  setCaption(showCap ? c : null);
+}
+
+let capKey = null, capT = null;
+function setCaption(c){
+  const k = c ? c[1] : null;
+  if (k === capKey) return;
+  capKey = k; clearTimeout(capT);
+  cap.classList.remove('show');
+  if (!c) return;
+  capT = setTimeout(()=>{ capText.textContent=c[1]; capRef.textContent=c[2]; cap.classList.add('show'); }, reduce?0:260);
+}
+
+/* =========================================================
+   7. LOOP — eased scroll position
+   ========================================================= */
+function frame(){
+  const top = timeline.offsetTop;
+  let target = Math.max(0, Math.min(WEND, scrollY - top));
+  cur = reduce ? target : cur + (target-cur)*.14;
+  if (Math.abs(target-cur) < .6) cur = target;
+
+  // canvas visibility: fade in after the hero, out before the finale
+  const inT = Math.min(1, Math.max(0, (scrollY - (top - vh*.6)) / (vh*.5)));
+  const outT = Math.min(1, Math.max(0, (scrollY - (top + WEND + vh*.15)) / (vh*.55)));
+  const vis = inT*(1-outT);
+  cv.style.opacity = vis; hud.classList.toggle('show', vis>.3);
+  if (vis < .3) setCaption(null);
+  cv.style.pointerEvents = vis>.5 ? 'auto' : 'none';
+
+  if (Math.abs(cur-last) > .05 && vis>0){ last = cur; draw(); }
+  document.querySelectorAll('.reveal').forEach(el=>{ if (el.getBoundingClientRect().top < vh*.8) el.classList.add('in'); });
+  requestAnimationFrame(frame);
+}
+
+/* =========================================================
+   8. TAP / HOVER A NAME
+   ========================================================= */
+function pick(e){
+  const x=e.clientX, y=e.clientY;
+  for (let i=hits.length-1;i>=0;i--){ const h=hits[i]; if (x>=h.x && x<=h.x+h.w && y>=h.y && y<=h.y+h.h) return h.p; }
+  return null;
+}
+function showTT(p,x,y){
+  const age = p.est ? '' : p.death>4 ? `Lived ${p.life} years. ` : '';
+  tt.querySelector('b').textContent = p.name;
+  tt.querySelector('span').textContent = age + (p.rel || (p.par ? `Son of ${p.par.name}` : ''));
+  tt.querySelector('em').textContent = p.ref || '';
+  tt.classList.add('show');
+  const w=tt.offsetWidth, h=tt.offsetHeight;
+  tt.style.left = Math.max(10,Math.min(vw-w-10,x-w/2))+'px';
+  tt.style.top = Math.max(10, y-h-16)+'px';
+}
+const hideTT = () => tt.classList.remove('show');
+cv.addEventListener('click',e=>{ const p=pick(e); p ? showTT(p,e.clientX,e.clientY) : hideTT(); });
+cv.addEventListener('mousemove',e=>{ const p=pick(e); cv.style.cursor = p?'pointer':'default'; });
+addEventListener('scroll',()=>{ if (tt.classList.contains('show')) hideTT(); },{passive:true});
+
+/* screen-reader list of the line */
+function renderSR(){
+  document.getElementById('srList').innerHTML = MAINS.map(p=>`<li>${p.name}${p.est?'':`, lived ${p.life||0} years`} (${p.ref})</li>`).join('');
+  document.getElementById('hudSrc').textContent = MODE==='luke' ? 'Luke 3:23–38' : 'Matthew 1:1–17';
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.m===MODE)));
+}
+renderSR();
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  if (b.dataset.m===MODE) return;
+  MODE = b.dataset.m;
+  try { history.replaceState(null,'', MODE==='matthew' ? '#matthew' : location.pathname + location.search); } catch(e){}
+  applyMode(); build(); renderSR(); capKey='__'; setCaption(null); hideTT();
+}));
+
+/* =========================================================
+   INIT
+   ========================================================= */
+let rw = innerWidth;
+addEventListener('resize',()=>{ if (innerWidth!==rw || Math.abs(innerHeight-vh)>120){ rw=innerWidth; build(); } });
+build();
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(()=>{ last=-1; });
+requestAnimationFrame(frame);
+</script>
+<script src="assets/site.js?v=4309e445"></script>
+</body>
+</html>

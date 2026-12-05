@@ -16,6 +16,7 @@
     ['paulmap.html', "Paul's Journeys"],
     ['jesusmap.html', "Jesus' Journeys"],
     ['otmap.html', 'OT Journeys'],
+    ['genealogy.html', 'Adam to Jesus'],
     ['KingsJudaIsrael.html', 'Kings'],
     ['BibleChronos.html', 'Chronology'],
     ['BooksGraphs.html', 'Book Graphs']
