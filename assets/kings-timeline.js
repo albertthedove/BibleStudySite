@@ -1,6 +1,6 @@
 /* Kings page: timeline and table, both built from data/kings.json so they can never disagree. */
 (async function () {
-  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=02f56db6').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=2030329b').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
   const D = await getJSON('data/kings.json');
   const rows = D.kings;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

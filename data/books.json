@@ -1,7 +1,7 @@
 {
  "groups": {
-  "paul": "Paul's letters",
   "gospels": "Gospels & Acts",
+  "paul": "Paul's letters",
   "general": "General letters",
   "rev": "Revelation"
  },
