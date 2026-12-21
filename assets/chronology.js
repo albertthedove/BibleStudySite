@@ -1,7 +1,7 @@
 /* Chronology page: Old Testament table from data/ot-books.json, New Testament table from data/books.json
    (the same source as the NT timeline and Book Graphs). */
 (async function () {
-  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=02f56db6').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=2030329b').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const [OT, NT] = await Promise.all([getJSON('data/ot-books.json'), getJSON('data/books.json')]);
   const search = document.getElementById('globalSearch');

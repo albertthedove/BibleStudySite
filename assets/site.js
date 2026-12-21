@@ -12,11 +12,11 @@
 
   var pages = [
     ['index.html', 'Home'],
+    ['jesusmap.html', "Jesus' Journeys"],
+    ['genealogy.html', 'Adam to Jesus'],
     ['PaulineChurches.html', 'NT Timeline & Letters'],
     ['paulmap.html', "Paul's Journeys"],
-    ['jesusmap.html', "Jesus' Journeys"],
     ['otmap.html', 'OT Journeys'],
-    ['genealogy.html', 'Adam to Jesus'],
     ['KingsJudaIsrael.html', 'Kings'],
     ['BibleChronos.html', 'Chronology'],
     ['BooksGraphs.html', 'Book Graphs']
@@ -44,7 +44,7 @@
 
   // ---- site search: data is loaded the first time the search box opens ----
   var IDX = null, dlg = null;
-  function getJSON(u) { return fetch(u + (u.indexOf('?') > -1 ? '&' : '?') + 'v=02f56db6').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  function getJSON(u) { return fetch(u + (u.indexOf('?') > -1 ? '&' : '?') + 'v=2030329b').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function strip(t) { return String(t || '').replace(/<[^>]+>/g, ''); }
   function buildIndex() {
@@ -60,7 +60,7 @@
         if (d[1]) d[1].books.forEach(function (b) { add('Book', b.name, 'Old Testament · ' + b.date + ' · ' + b.author, b.theme, 'BibleChronos.html?q=' + encodeURIComponent(b.name)); });
         if (d[2]) d[2].kings.forEach(function (k) { add('King', k.name, k.kingdom + ' · ' + k.start + '–' + k.end + ' BC · ' + k.evalText, k.notes + ' ' + k.prophets + ' ' + k.refs, 'KingsJudaIsrael.html?q=' + encodeURIComponent(k.name.split(' /')[0].split(' (')[0])); });
         if (d[3]) d[3].forEach(function (c) { add('Church', c.city, c.modern + (c.letters && c.letters !== '—' ? ' · ' + c.letters : ''), c.province + ' ' + c.notes, 'paulmap.html?city=' + c.id); });
-        [['paulmap.html', d[4], "Paul's journeys"], ['jesusmap.html', d[5], "Jesus' journeys"], ['otmap.html', d[6], 'Old Testament journeys']].forEach(function (m) {
+        [['jesusmap.html', d[5], "Jesus' journeys"], ['paulmap.html', d[4], "Paul's journeys"], ['otmap.html', d[6], 'Old Testament journeys']].forEach(function (m) {
           var J = m[1]; if (!J) return;
           Object.keys(J.J).forEach(function (k) { add('Journey', strip(J.J[k].name), m[2] + (J.J[k].years ? ' · ' + J.J[k].years : ''), strip(J.J[k].sum), m[0] + '?journey=' + k); });
           Object.keys(J.C).forEach(function (id) {

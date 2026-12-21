@@ -1,6 +1,6 @@
 /* NT timeline: every New Testament book on one chart, plus Paul's journeys and key events */
 (async function () {
-  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=02f56db6').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const getJSON = u => fetch(u + (u.includes('?') ? '&' : '?') + 'v=2030329b').then(r => { if (!r.ok) throw new Error(u); return r.json(); });
   const [D, CH] = await Promise.all([getJSON('data/books.json'), getJSON('data/churches.json')]);
   const COL = { paul: 'var(--j2)', gospels: 'var(--j5)', general: 'var(--j6)', rev: 'var(--j7)', ev: 'var(--j0)' };
   const MIN = D.min;
@@ -41,9 +41,9 @@
     let h = `<div class="tl-axis"><div></div><div class="ticks">${ticks()}</div></div>`;
     if (TEMPLE) h += `<div class="tl-vline" style="--f:${pct(TEMPLE.start) / 100}"></div><span class="tl-vtag" tabindex="0" style="--f:${pct(TEMPLE.start) / 100}" title="No New Testament book explicitly describes the temple’s destruction as already past.">AD ${TEMPLE.start}: temple destroyed</span>`;
     if (state.extras) {
-      h += `<div class="tl-lane" style="--c:var(--j0)"><span>Paul’s journeys and key events</span></div>`;
-      D.journeys.forEach(j => { h += row(j.name, bar(j, 'journey', COL.ev, '. Opens the map'), false); });
+      h += `<div class="tl-lane" style="--c:var(--j0)"><span>Key events and Paul’s journeys</span></div>`;
       D.events.slice().sort((a, b) => a.start - b.start || a.end - b.end).forEach(e => { h += row(e.name, bar(e, 'event', COL.ev), false); });
+      D.journeys.forEach(j => { h += row(j.name, bar(j, 'journey', COL.ev, '. Opens the map'), false); });
     }
     const books = D.books.map(view);
     const ghost = b => {
