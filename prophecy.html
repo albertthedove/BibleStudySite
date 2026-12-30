@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old Testament Promises Fulfilled in Jesus: Arc Chart | VizBible</title>
+<meta name="description" content="An arc chart linking Old Testament prophecies to the New Testament passages that say they are fulfilled in Jesus, with both passages in KJV and WEB.">
+<link rel="canonical" href="https://vizbible.com/prophecy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VizBible">
+<meta property="og:title" content="Promises kept in Jesus"><meta property="og:description" content="An arc chart linking Old Testament prophecies to the New Testament passages that say they are fulfilled in Jesus, with both passages in KJV and WEB.">
+<meta property="og:url" content="https://vizbible.com/prophecy.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://vizbible.com/assets/og/prophecy.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=71fb8938">
+<link rel="stylesheet" href="assets/features.css?v=77e31841">
+<style>
+.arcbox { padding: 8px 8px 0; }
+#arcs { display: block; width: 100%; height: auto; }
+#arcs .base { stroke: var(--line); stroke-width: 2; }
+#arcs .bk { fill: var(--line); }
+#arcs .bk.alt { fill: color-mix(in srgb, var(--muted) 40%, transparent); }
+#arcs .glbl { font: 600 15px var(--sans); fill: var(--muted); }
+#arcs .tlbl { font: 700 17px var(--sans); fill: var(--ink); letter-spacing: .06em; }
+#arcs path.arc { fill: none; stroke-width: 2.4; opacity: .55; cursor: pointer; transition: opacity .15s, stroke-width .15s; }
+#arcs path.arc:hover, #arcs path.arc.sel { opacity: 1; stroke-width: 4.5; }
+#arcs path.arc.dim { opacity: .12; }
+#arcs .hit { fill: none; stroke: transparent; stroke-width: 14; cursor: pointer; }
+.st-birth { --sc: var(--j3); } .st-ministry { --sc: var(--j1); } .st-death { --sc: var(--j4); } .st-risen { --sc: var(--j5); }
+#arcs path.arc { stroke: var(--sc); }
+.legendrow i { width: 22px; height: 4px; border-radius: 2px; background: var(--sc); display: inline-block; }
+.pdetail { margin: 16px 0; }
+.pdetail h2 { margin: 6px 0 2px; font-size: 24px; }
+.pcols { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: start; margin-top: 8px; }
+.pcols .arrow { font-size: 26px; color: var(--muted); padding-top: 40px; }
+@media (max-width: 760px) { .pcols { grid-template-columns: 1fr; } .pcols .arrow { padding: 0; text-align: center; transform: rotate(90deg); } }
+.pcols h3 { font: 700 12.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.how { font-size: 14.5px; color: var(--muted); margin: 8px 0 0; }
+.plist { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; margin-top: 8px; }
+.plist button { text-align: left; font: 500 14.5px/1.35 var(--sans); padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); border-left: 5px solid var(--sc); background: var(--panel); color: var(--ink); cursor: pointer; }
+.plist button small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.plist button[aria-pressed="true"] { border-color: var(--sc); background: color-mix(in srgb, var(--sc) 10%, var(--panel)); }
+.plist h3 { grid-column: 1 / -1; margin: 14px 0 0; font: 700 13px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+<main id="main" class="fpage">
+<header class="fhead">
+  <h1>Promises kept in Jesus</h1>
+  <p>Each arc joins an Old Testament passage to the place where the New Testament says it is fulfilled in Jesus. Tap an arc to read both.</p>
+</header>
+<div class="ftools">
+  <div class="chips" id="fst" role="group" aria-label="Show"></div>
+  <div class="transsw"></div>
+</div>
+<div class="panel arcbox"><svg id="arcs" viewBox="0 0 1000 400" role="img" aria-label="Arc chart linking Old Testament passages to their New Testament fulfilment"></svg></div>
+<div class="legendrow" id="legend"></div>
+<section class="panel pdetail" id="detail" aria-live="polite"></section>
+<div class="plist" id="plist"></div>
+<div class="fnote">
+  <p><b>What is included.</b> Only passages that the New Testament itself quotes or names as fulfilled in Jesus, so every link here is made by Scripture, not by this site. Many other passages are often read as pointing to Christ; they are left out to keep the chart to what the text states.</p>
+  <p>The baseline runs through the Bible from Genesis to Revelation, in proportion to the number of chapters; the New Testament is drawn wider so its books can be told apart.</p>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/site.js?v=2f90ed2e"></script>
+<script src="assets/verses.js?v=498be3e8"></script>
+<script src="assets/prophecy.js?v=c6a1f78f"></script>
+</body>
+</html>

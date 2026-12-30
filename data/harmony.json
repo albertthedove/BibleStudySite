@@ -1,0 +1,1314 @@
+{
+ "gospels": {
+  "m": "Matthew",
+  "k": "Mark",
+  "l": "Luke",
+  "j": "John"
+ },
+ "groups": [
+  {
+   "name": "Before his birth",
+   "events": [
+    {
+     "t": "The Word became flesh",
+     "refs": {
+      "j": [
+       "John 1:1–18"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Genealogy of Jesus",
+     "refs": {
+      "m": [
+       "Matthew 1:1–17"
+      ],
+      "l": [
+       "Luke 3:23–38"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "John the Baptist's birth foretold",
+     "refs": {
+      "l": [
+       "Luke 1:5–25"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Gabriel announces Jesus' birth to Mary",
+     "refs": {
+      "l": [
+       "Luke 1:26–38"
+      ]
+     },
+     "place": "nazareth",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Mary visits Elizabeth",
+     "refs": {
+      "l": [
+       "Luke 1:39–56"
+      ]
+     },
+     "place": null,
+     "where": "hill country of Judah",
+     "note": null
+    },
+    {
+     "t": "John the Baptist is born",
+     "refs": {
+      "l": [
+       "Luke 1:57–80"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "An angel speaks to Joseph",
+     "refs": {
+      "m": [
+       "Matthew 1:18–25"
+      ]
+     },
+     "place": "nazareth",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Birth and childhood",
+   "events": [
+    {
+     "t": "Jesus is born in Bethlehem",
+     "refs": {
+      "m": [
+       "Matthew 2:1"
+      ],
+      "l": [
+       "Luke 2:1–7"
+      ]
+     },
+     "place": "bethlehem",
+     "where": null,
+     "note": "Matthew mentions the birth (Matt 1:25, 2:1); Luke tells the story."
+    },
+    {
+     "t": "Angels and shepherds",
+     "refs": {
+      "l": [
+       "Luke 2:8–20"
+      ]
+     },
+     "place": "bethlehem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Presented in the temple",
+     "refs": {
+      "l": [
+       "Luke 2:21–38"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Wise men from the east",
+     "refs": {
+      "m": [
+       "Matthew 2:1–12"
+      ]
+     },
+     "place": "bethlehem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Flight into Egypt",
+     "refs": {
+      "m": [
+       "Matthew 2:13–18"
+      ]
+     },
+     "place": "egypt",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Home to Nazareth",
+     "refs": {
+      "m": [
+       "Matthew 2:19–23"
+      ],
+      "l": [
+       "Luke 2:39–40"
+      ]
+     },
+     "place": "nazareth",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The boy Jesus in the temple",
+     "refs": {
+      "l": [
+       "Luke 2:41–52"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Preparation",
+   "events": [
+    {
+     "t": "John the Baptist preaches",
+     "refs": {
+      "m": [
+       "Matthew 3:1–12"
+      ],
+      "k": [
+       "Mark 1:1–8"
+      ],
+      "l": [
+       "Luke 3:1–18"
+      ],
+      "j": [
+       "John 1:19–28"
+      ]
+     },
+     "place": "jordan",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus is baptised",
+     "refs": {
+      "m": [
+       "Matthew 3:13–17"
+      ],
+      "k": [
+       "Mark 1:9–11"
+      ],
+      "l": [
+       "Luke 3:21–22"
+      ],
+      "j": [
+       "John 1:29–34"
+      ]
+     },
+     "place": "jordan",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Tempted in the wilderness",
+     "refs": {
+      "m": [
+       "Matthew 4:1–11"
+      ],
+      "k": [
+       "Mark 1:12–13"
+      ],
+      "l": [
+       "Luke 4:1–13"
+      ]
+     },
+     "place": "wilderness",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Early ministry",
+   "events": [
+    {
+     "t": "The first disciples follow Jesus",
+     "refs": {
+      "j": [
+       "John 1:35–51"
+      ]
+     },
+     "place": "jordan",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Water into wine",
+     "refs": {
+      "j": [
+       "John 2:1–11"
+      ]
+     },
+     "place": "cana",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus clears the temple (John's account)",
+     "refs": {
+      "j": [
+       "John 2:13–22"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": "John places a clearing of the temple early in the ministry; the other Gospels place one in the last week. Many see two events."
+    },
+    {
+     "t": "Nicodemus comes by night",
+     "refs": {
+      "j": [
+       "John 3:1–21"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The woman at the well",
+     "refs": {
+      "j": [
+       "John 4:1–42"
+      ]
+     },
+     "place": "sychar",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A royal official's son healed",
+     "refs": {
+      "j": [
+       "John 4:46–54"
+      ]
+     },
+     "place": "cana",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Ministry in Galilee",
+   "events": [
+    {
+     "t": "Rejected at Nazareth",
+     "refs": {
+      "m": [
+       "Matthew 13:54–58"
+      ],
+      "k": [
+       "Mark 6:1–6"
+      ],
+      "l": [
+       "Luke 4:16–30"
+      ]
+     },
+     "place": "nazareth",
+     "where": null,
+     "note": "Luke's account may be an earlier, separate visit."
+    },
+    {
+     "t": "Fishermen called to follow",
+     "refs": {
+      "m": [
+       "Matthew 4:18–22"
+      ],
+      "k": [
+       "Mark 1:16–20"
+      ],
+      "l": [
+       "Luke 5:1–11"
+      ]
+     },
+     "place": "tabgha",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "An unclean spirit cast out in the synagogue",
+     "refs": {
+      "k": [
+       "Mark 1:21–28"
+      ],
+      "l": [
+       "Luke 4:31–37"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Peter's mother-in-law healed",
+     "refs": {
+      "m": [
+       "Matthew 8:14–17"
+      ],
+      "k": [
+       "Mark 1:29–34"
+      ],
+      "l": [
+       "Luke 4:38–41"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A leper cleansed",
+     "refs": {
+      "m": [
+       "Matthew 8:1–4"
+      ],
+      "k": [
+       "Mark 1:40–45"
+      ],
+      "l": [
+       "Luke 5:12–16"
+      ]
+     },
+     "place": null,
+     "where": "Galilee",
+     "note": null
+    },
+    {
+     "t": "A paralysed man let down through the roof",
+     "refs": {
+      "m": [
+       "Matthew 9:1–8"
+      ],
+      "k": [
+       "Mark 2:1–12"
+      ],
+      "l": [
+       "Luke 5:17–26"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Matthew (Levi) called",
+     "refs": {
+      "m": [
+       "Matthew 9:9–13"
+      ],
+      "k": [
+       "Mark 2:13–17"
+      ],
+      "l": [
+       "Luke 5:27–32"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Healing at the pool of Bethesda",
+     "refs": {
+      "j": [
+       "John 5:1–15"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Lord of the sabbath",
+     "refs": {
+      "m": [
+       "Matthew 12:1–8"
+      ],
+      "k": [
+       "Mark 2:23–28"
+      ],
+      "l": [
+       "Luke 6:1–5"
+      ]
+     },
+     "place": null,
+     "where": "Galilee",
+     "note": null
+    },
+    {
+     "t": "The twelve apostles chosen",
+     "refs": {
+      "m": [
+       "Matthew 10:1–4"
+      ],
+      "k": [
+       "Mark 3:13–19"
+      ],
+      "l": [
+       "Luke 6:12–16"
+      ]
+     },
+     "place": null,
+     "where": "a mountain in Galilee",
+     "note": null
+    },
+    {
+     "t": "The Sermon on the Mount (Luke: on the plain)",
+     "refs": {
+      "m": [
+       "Matthew 5:1–7:29"
+      ],
+      "l": [
+       "Luke 6:17–49"
+      ]
+     },
+     "place": "beatitudes",
+     "where": null,
+     "note": "Matthew's sermon and Luke's are close in content; they may be one sermon or two."
+    },
+    {
+     "t": "A centurion's servant healed",
+     "refs": {
+      "m": [
+       "Matthew 8:5–13"
+      ],
+      "l": [
+       "Luke 7:1–10"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A widow's son raised at Nain",
+     "refs": {
+      "l": [
+       "Luke 7:11–17"
+      ]
+     },
+     "place": "nain",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A sinful woman anoints his feet",
+     "refs": {
+      "l": [
+       "Luke 7:36–50"
+      ]
+     },
+     "place": null,
+     "where": "Galilee",
+     "note": null
+    },
+    {
+     "t": "Parable of the sower",
+     "refs": {
+      "m": [
+       "Matthew 13:1–23"
+      ],
+      "k": [
+       "Mark 4:1–20"
+      ],
+      "l": [
+       "Luke 8:4–15"
+      ]
+     },
+     "place": "tabgha",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus calms the storm",
+     "refs": {
+      "m": [
+       "Matthew 8:23–27"
+      ],
+      "k": [
+       "Mark 4:35–41"
+      ],
+      "l": [
+       "Luke 8:22–25"
+      ]
+     },
+     "place": null,
+     "where": "Sea of Galilee",
+     "note": null
+    },
+    {
+     "t": "The Gerasene demoniac",
+     "refs": {
+      "m": [
+       "Matthew 8:28–34"
+      ],
+      "k": [
+       "Mark 5:1–20"
+      ],
+      "l": [
+       "Luke 8:26–39"
+      ]
+     },
+     "place": "gerasenes",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jairus's daughter and the woman who touched his garment",
+     "refs": {
+      "m": [
+       "Matthew 9:18–26"
+      ],
+      "k": [
+       "Mark 5:21–43"
+      ],
+      "l": [
+       "Luke 8:40–56"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The twelve sent out",
+     "refs": {
+      "m": [
+       "Matthew 10:5–15"
+      ],
+      "k": [
+       "Mark 6:7–13"
+      ],
+      "l": [
+       "Luke 9:1–6"
+      ]
+     },
+     "place": null,
+     "where": "Galilee",
+     "note": null
+    },
+    {
+     "t": "John the Baptist beheaded",
+     "refs": {
+      "m": [
+       "Matthew 14:1–12"
+      ],
+      "k": [
+       "Mark 6:14–29"
+      ],
+      "l": [
+       "Luke 9:7–9"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Five thousand fed",
+     "refs": {
+      "m": [
+       "Matthew 14:13–21"
+      ],
+      "k": [
+       "Mark 6:30–44"
+      ],
+      "l": [
+       "Luke 9:10–17"
+      ],
+      "j": [
+       "John 6:1–14"
+      ]
+     },
+     "place": "bethsaida",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus walks on the water",
+     "refs": {
+      "m": [
+       "Matthew 14:22–33"
+      ],
+      "k": [
+       "Mark 6:45–52"
+      ],
+      "j": [
+       "John 6:15–21"
+      ]
+     },
+     "place": null,
+     "where": "Sea of Galilee",
+     "note": null
+    },
+    {
+     "t": "I am the bread of life",
+     "refs": {
+      "j": [
+       "John 6:22–59"
+      ]
+     },
+     "place": "capernaum",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Retreats north and east",
+   "events": [
+    {
+     "t": "A Syrophoenician woman's daughter",
+     "refs": {
+      "m": [
+       "Matthew 15:21–28"
+      ],
+      "k": [
+       "Mark 7:24–30"
+      ]
+     },
+     "place": "tyre",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Four thousand fed",
+     "refs": {
+      "m": [
+       "Matthew 15:32–39"
+      ],
+      "k": [
+       "Mark 8:1–10"
+      ]
+     },
+     "place": null,
+     "where": "Decapolis",
+     "note": null
+    },
+    {
+     "t": "Peter: Thou art the Christ",
+     "refs": {
+      "m": [
+       "Matthew 16:13–20"
+      ],
+      "k": [
+       "Mark 8:27–30"
+      ],
+      "l": [
+       "Luke 9:18–21"
+      ]
+     },
+     "place": "caesareaphilippi",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus foretells his death and resurrection",
+     "refs": {
+      "m": [
+       "Matthew 16:21–28"
+      ],
+      "k": [
+       "Mark 8:31–9:1"
+      ],
+      "l": [
+       "Luke 9:22–27"
+      ]
+     },
+     "place": "caesareaphilippi",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The Transfiguration",
+     "refs": {
+      "m": [
+       "Matthew 17:1–13"
+      ],
+      "k": [
+       "Mark 9:2–13"
+      ],
+      "l": [
+       "Luke 9:28–36"
+      ]
+     },
+     "place": "transfiguration",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A boy with an unclean spirit healed",
+     "refs": {
+      "m": [
+       "Matthew 17:14–21"
+      ],
+      "k": [
+       "Mark 9:14–29"
+      ],
+      "l": [
+       "Luke 9:37–43"
+      ]
+     },
+     "place": "transfiguration",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Later ministry",
+   "events": [
+    {
+     "t": "The seventy sent out",
+     "refs": {
+      "l": [
+       "Luke 10:1–24"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The good Samaritan",
+     "refs": {
+      "l": [
+       "Luke 10:25–37"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Mary and Martha",
+     "refs": {
+      "l": [
+       "Luke 10:38–42"
+      ]
+     },
+     "place": "bethany",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "At the feast of tabernacles",
+     "refs": {
+      "j": [
+       "John 7:10–52"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "A man born blind receives sight",
+     "refs": {
+      "j": [
+       "John 9:1–41"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "I am the good shepherd",
+     "refs": {
+      "j": [
+       "John 10:1–21"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The lost sheep, the lost coin and the prodigal son",
+     "refs": {
+      "l": [
+       "Luke 15:1–32"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Lazarus raised from the dead",
+     "refs": {
+      "j": [
+       "John 11:1–44"
+      ]
+     },
+     "place": "bethany",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Road to Jerusalem",
+   "events": [
+    {
+     "t": "Jesus blesses the children",
+     "refs": {
+      "m": [
+       "Matthew 19:13–15"
+      ],
+      "k": [
+       "Mark 10:13–16"
+      ],
+      "l": [
+       "Luke 18:15–17"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The rich young ruler",
+     "refs": {
+      "m": [
+       "Matthew 19:16–30"
+      ],
+      "k": [
+       "Mark 10:17–31"
+      ],
+      "l": [
+       "Luke 18:18–30"
+      ]
+     },
+     "place": null,
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Blind Bartimaeus healed",
+     "refs": {
+      "m": [
+       "Matthew 20:29–34"
+      ],
+      "k": [
+       "Mark 10:46–52"
+      ],
+      "l": [
+       "Luke 18:35–43"
+      ]
+     },
+     "place": "jericho",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Zacchaeus",
+     "refs": {
+      "l": [
+       "Luke 19:1–10"
+      ]
+     },
+     "place": "jericho",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Passion week",
+   "events": [
+    {
+     "t": "Anointed at Bethany",
+     "refs": {
+      "m": [
+       "Matthew 26:6–13"
+      ],
+      "k": [
+       "Mark 14:3–9"
+      ],
+      "j": [
+       "John 12:1–8"
+      ]
+     },
+     "place": "bethany",
+     "where": null,
+     "note": "John dates it six days before the Passover; Matthew and Mark tell it later in the week."
+    },
+    {
+     "t": "The triumphal entry",
+     "refs": {
+      "m": [
+       "Matthew 21:1–11"
+      ],
+      "k": [
+       "Mark 11:1–11"
+      ],
+      "l": [
+       "Luke 19:28–44"
+      ],
+      "j": [
+       "John 12:12–19"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus clears the temple",
+     "refs": {
+      "m": [
+       "Matthew 21:12–17"
+      ],
+      "k": [
+       "Mark 11:15–19"
+      ],
+      "l": [
+       "Luke 19:45–48"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Teaching on the Mount of Olives",
+     "refs": {
+      "m": [
+       "Matthew 24:1–25:46"
+      ],
+      "k": [
+       "Mark 13:1–37"
+      ],
+      "l": [
+       "Luke 21:5–36"
+      ]
+     },
+     "place": "olivet",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The Last Supper",
+     "refs": {
+      "m": [
+       "Matthew 26:17–30"
+      ],
+      "k": [
+       "Mark 14:12–26"
+      ],
+      "l": [
+       "Luke 22:7–38"
+      ],
+      "j": [
+       "John 13:1–38"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Farewell teaching and prayer",
+     "refs": {
+      "j": [
+       "John 14:1–17:26"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Prayer in Gethsemane",
+     "refs": {
+      "m": [
+       "Matthew 26:36–46"
+      ],
+      "k": [
+       "Mark 14:32–42"
+      ],
+      "l": [
+       "Luke 22:39–46"
+      ],
+      "j": [
+       "John 18:1"
+      ]
+     },
+     "place": "gethsemane",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Betrayed and arrested",
+     "refs": {
+      "m": [
+       "Matthew 26:47–56"
+      ],
+      "k": [
+       "Mark 14:43–52"
+      ],
+      "l": [
+       "Luke 22:47–53"
+      ],
+      "j": [
+       "John 18:2–12"
+      ]
+     },
+     "place": "gethsemane",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Before the high priest and the council",
+     "refs": {
+      "m": [
+       "Matthew 26:57–68"
+      ],
+      "k": [
+       "Mark 14:53–65"
+      ],
+      "l": [
+       "Luke 22:54",
+       "Luke 22:63–71"
+      ],
+      "j": [
+       "John 18:13–14",
+       "John 18:19–24"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Peter denies Jesus",
+     "refs": {
+      "m": [
+       "Matthew 26:69–75"
+      ],
+      "k": [
+       "Mark 14:66–72"
+      ],
+      "l": [
+       "Luke 22:55–62"
+      ],
+      "j": [
+       "John 18:15–18",
+       "John 18:25–27"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Before Pilate (and Herod)",
+     "refs": {
+      "m": [
+       "Matthew 27:1–2",
+       "Matthew 27:11–26"
+      ],
+      "k": [
+       "Mark 15:1–15"
+      ],
+      "l": [
+       "Luke 23:1–25"
+      ],
+      "j": [
+       "John 18:28–19:16"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The crucifixion",
+     "refs": {
+      "m": [
+       "Matthew 27:32–56"
+      ],
+      "k": [
+       "Mark 15:21–41"
+      ],
+      "l": [
+       "Luke 23:26–49"
+      ],
+      "j": [
+       "John 19:17–37"
+      ]
+     },
+     "place": "golgotha",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The burial",
+     "refs": {
+      "m": [
+       "Matthew 27:57–61"
+      ],
+      "k": [
+       "Mark 15:42–47"
+      ],
+      "l": [
+       "Luke 23:50–56"
+      ],
+      "j": [
+       "John 19:38–42"
+      ]
+     },
+     "place": "golgotha",
+     "where": null,
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Resurrection and ascension",
+   "events": [
+    {
+     "t": "The empty tomb",
+     "refs": {
+      "m": [
+       "Matthew 28:1–10"
+      ],
+      "k": [
+       "Mark 16:1–8"
+      ],
+      "l": [
+       "Luke 24:1–12"
+      ],
+      "j": [
+       "John 20:1–10"
+      ]
+     },
+     "place": "golgotha",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Jesus appears to Mary Magdalene",
+     "refs": {
+      "k": [
+       "Mark 16:9–11"
+      ],
+      "j": [
+       "John 20:11–18"
+      ]
+     },
+     "place": "golgotha",
+     "where": null,
+     "note": "Mark 16:9–20 is not in the earliest surviving manuscripts."
+    },
+    {
+     "t": "The road to Emmaus",
+     "refs": {
+      "k": [
+       "Mark 16:12–13"
+      ],
+      "l": [
+       "Luke 24:13–35"
+      ]
+     },
+     "place": "emmaus",
+     "where": null,
+     "note": "Mark 16:9–20 is not in the earliest surviving manuscripts."
+    },
+    {
+     "t": "Jesus appears to the disciples",
+     "refs": {
+      "k": [
+       "Mark 16:14"
+      ],
+      "l": [
+       "Luke 24:36–43"
+      ],
+      "j": [
+       "John 20:19–25"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": "Mark 16:9–20 is not in the earliest surviving manuscripts."
+    },
+    {
+     "t": "Thomas believes",
+     "refs": {
+      "j": [
+       "John 20:26–29"
+      ]
+     },
+     "place": "jerusalem",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "Breakfast by the Sea of Galilee",
+     "refs": {
+      "j": [
+       "John 21:1–23"
+      ]
+     },
+     "place": "tabgha",
+     "where": null,
+     "note": null
+    },
+    {
+     "t": "The Great Commission",
+     "refs": {
+      "m": [
+       "Matthew 28:16–20"
+      ],
+      "k": [
+       "Mark 16:15–18"
+      ]
+     },
+     "place": null,
+     "where": "a mountain in Galilee",
+     "note": "Mark 16:9–20 is not in the earliest surviving manuscripts."
+    },
+    {
+     "t": "The ascension",
+     "refs": {
+      "k": [
+       "Mark 16:19–20"
+      ],
+      "l": [
+       "Luke 24:50–53"
+      ]
+     },
+     "place": "olivet",
+     "where": null,
+     "note": "Mark 16:9–20 is not in the earliest surviving manuscripts. Acts 1:9–12 places it at the Mount of Olives."
+    }
+   ]
+  }
+ ]
+}

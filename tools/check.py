@@ -51,6 +51,37 @@ for p in ('data/paul-journeys.json', 'data/jesus-journeys.json'):
         if len(c.get('ll', [])) != 2:
             problems.append(f'{p}: place {slug} has no coordinates')
 
+
+# 3b. Life of Jesus pages: every quoted verse has KJV and WEB text, Gospel keys are valid, places exist on the Jesus map
+JC = (data.get('data/jesus-journeys.json') or {}).get('C', {})
+def verses(o, path):
+    if isinstance(o, dict):
+        if {'ref', 'kjv', 'web'} <= o.keys():
+            if not (o['ref'] and o['kjv'].strip() and o['web'].strip()):
+                problems.append(f'{path}: verse {o.get("ref")} is missing text')
+        for k, v in o.items():
+            if k == 'refs' and isinstance(v, dict):
+                for g in v:
+                    if g not in 'mklj':
+                        problems.append(f'{path}: unknown Gospel key {g}')
+            if k == 'place' and v and 'passion' not in path and v not in JC:
+                problems.append(f'{path}: place {v} is not on the Jesus map')
+            verses(v, path)
+    elif isinstance(o, list):
+        for v in o:
+            verses(v, path)
+for p in ('data/harmony.json', 'data/sayings.json', 'data/prophecies.json', 'data/seven-churches.json', 'data/covenants.json', 'data/passion-week.json'):
+    if p in data:
+        verses(data[p], p)
+    else:
+        problems.append(f'{p} is missing')
+PW = data.get('data/passion-week.json')
+if PW:
+    for d in PW['days']:
+        for e in d['events']:
+            if e['place'] and e['place'] not in PW['places']:
+                problems.append(f"passion-week.json: unknown place {e['place']}")
+
 # 4. local links and files referenced by each page exist
 attr = re.compile(r'(?:src|href)="([^"#:?]+)(?:\?[^"]*)?"')
 for page in sorted(glob.glob('*.html')):

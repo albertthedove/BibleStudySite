@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Four Gospels Side by Side: A Gospel Harmony | VizBible</title>
+<meta name="description" content="A Gospel harmony chart: every major event in the life of Jesus, which of Matthew, Mark, Luke and John record it, with references and places.">
+<link rel="canonical" href="https://vizbible.com/harmony.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VizBible">
+<meta property="og:title" content="The four Gospels side by side"><meta property="og:description" content="A Gospel harmony chart: every major event in the life of Jesus, which of Matthew, Mark, Luke and John record it, with references and places.">
+<meta property="og:url" content="https://vizbible.com/harmony.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://vizbible.com/assets/og/harmony.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=71fb8938">
+<link rel="stylesheet" href="assets/features.css?v=77e31841">
+<style>
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 16px; }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat { padding: 10px 12px; }
+.stat b { display: block; font: 700 15px var(--sans); }
+.stat .bar { height: 8px; border-radius: 4px; background: var(--line); margin: 6px 0 4px; overflow: hidden; }
+.stat .bar i { display: block; height: 100%; }
+.stat small { color: var(--muted); font-size: 12.5px; }
+.hz { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.hz th, .hz td { padding: 8px 10px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); font-size: 14.5px; }
+.hz thead th { background: var(--panel); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; border-top: 0; }
+.hz thead th.g-m { color: var(--gm); } .hz thead th.g-k { color: var(--gk); } .hz thead th.g-l { color: var(--gl); } .hz thead th.g-j { color: var(--gj); }
+.hz tr.grp td { background: color-mix(in srgb, var(--accent) 8%, var(--panel)); font: 700 13px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.hz tr.ev { cursor: pointer; }
+.hz tr.ev:hover td { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.hz td.t { font-weight: 600; width: 34%; }
+.hz td.c { width: 13%; white-space: nowrap; }
+.hz td.c span.cell { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 13.5px; }
+.hz td.g-m span.cell { background: color-mix(in srgb, var(--gm) 16%, transparent); } .hz td.g-k span.cell { background: color-mix(in srgb, var(--gk) 16%, transparent); }
+.hz td.g-l span.cell { background: color-mix(in srgb, var(--gl) 16%, transparent); } .hz td.g-j span.cell { background: color-mix(in srgb, var(--gj) 16%, transparent); }
+.hz td.w { color: var(--muted); font-size: 13.5px; }
+.hz tr.det td { background: color-mix(in srgb, var(--accent) 4%, var(--panel)); border-top: 0; padding: 4px 14px 14px; }
+.hz .mk { display: none; }
+@media (max-width: 760px) {
+  .hz td.c { width: auto; text-align: center; } .hz td.c span.cell { display: none; } .hz .mk { display: inline-block; }
+  .hz td.w { display: none; } .hz th.w { display: none; } .hz thead th { font-size: 11px; padding: 8px 4px; text-align: center; } .hz thead th:first-child { text-align: left; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+<main id="main" class="fpage">
+<header class="fhead">
+  <h1>The four Gospels side by side</h1>
+  <p>Every major event in the life of Jesus, and which Gospels record it. Tap an event for the references.</p>
+</header>
+<div class="ftools">
+  <div class="chips" id="fshow" role="group" aria-label="Show events">
+    <button type="button" data-f="all" aria-pressed="true">All events</button>
+    <button type="button" data-f="four" aria-pressed="false">In all four Gospels</button>
+    <button type="button" data-f="one" aria-pressed="false">In one Gospel only</button>
+  </div>
+  <div class="chips" id="fg" role="group" aria-label="Recorded by">
+    <button type="button" data-g="" aria-pressed="true">Any Gospel</button>
+    <button type="button" data-g="m" aria-pressed="false">Matthew</button><button type="button" data-g="k" aria-pressed="false">Mark</button>
+    <button type="button" data-g="l" aria-pressed="false">Luke</button><button type="button" data-g="j" aria-pressed="false">John</button>
+  </div>
+</div>
+<div class="stats" id="stats"></div>
+<table class="hz" id="hz">
+  <thead><tr><th scope="col">Event</th><th scope="col" class="g-m">Matthew</th><th scope="col" class="g-k">Mark</th><th scope="col" class="g-l">Luke</th><th scope="col" class="g-j">John</th><th scope="col" class="w">Where</th></tr></thead>
+  <tbody></tbody>
+</table>
+<div class="fnote">
+  <p><b>How to read this.</b> Events run in a broadly chronological order, following a traditional harmony. The Gospel writers sometimes arrange events by theme rather than by date, so the exact order of some events is uncertain. A shaded cell means that Gospel records the event.</p>
+  <p>Places link to the <a href="jesusmap.html">Jesus’ journeys map</a>. References open on Bible Gateway in the King James Version.</p>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/site.js?v=2f90ed2e"></script>
+<script src="assets/verses.js?v=498be3e8"></script>
+<script src="assets/harmony.js?v=aba05f13"></script>
+</body>
+</html>

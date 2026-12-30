@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Seven Churches of Revelation: Map and Messages | VizBible</title>
+<meta name="description" content="The seven churches of Revelation 2–3 on a map, with Jesus' words to each: how he names himself, praise, correction, counsel and promise, in KJV and WEB.">
+<link rel="canonical" href="https://vizbible.com/sevenchurches.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VizBible">
+<meta property="og:title" content="The seven churches of Revelation"><meta property="og:description" content="The seven churches of Revelation 2–3 on a map, with Jesus' words to each: how he names himself, praise, correction, counsel and promise, in KJV and WEB.">
+<meta property="og:url" content="https://vizbible.com/sevenchurches.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://vizbible.com/assets/og/sevenchurches.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=71fb8938">
+<link rel="stylesheet" href="assets/features.css?v=77e31841">
+<style>
+.cw { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 880px) { .cw { grid-template-columns: 1fr; } }
+.mapbox { padding: 0; overflow: hidden; }
+#cmap { display: block; width: 100%; height: auto; background: color-mix(in srgb, var(--j2) 10%, var(--panel)); }
+#cmap .land { fill: var(--bg); stroke: color-mix(in srgb, var(--muted) 50%, transparent); stroke-width: 1; }
+#cmap .route { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 9 7; stroke-linecap: round; }
+#cmap .msg { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 3 6; }
+#cmap .pin { cursor: pointer; }
+#cmap .pin circle { fill: var(--accent); stroke: var(--panel); stroke-width: 3; }
+#cmap .pin .num { font: 700 17px var(--sans); fill: var(--accent-ink); }
+#cmap .pin .nm { font: 700 21px var(--serif); fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; }
+#cmap .pin.sel circle { fill: var(--gold); }
+#cmap .patmos circle { fill: var(--muted); }
+#cmap .sea { font: italic 600 19px var(--sans); fill: color-mix(in srgb, var(--j2) 60%, var(--muted)); letter-spacing: .1em; }
+.mapcap { padding: 8px 14px 10px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+.matrix { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.matrix th, .matrix td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: center; }
+.matrix th:first-child, .matrix td:first-child { text-align: left; }
+.matrix thead th { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.matrix tr { cursor: pointer; } .matrix tbody tr:hover td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.matrix tr.sel td { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+.yes { color: var(--j6); font-weight: 700; } .no { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; margin-top: 18px; }
+.ccard { scroll-margin-top: 80px; }
+.ccard.sel { outline: 3px solid var(--gold); }
+.ccard h2 { margin: 0; font-size: 24px; display: flex; gap: 10px; align-items: center; }
+.ccard h2 .n { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 700 15px var(--sans); }
+.ccard .sub { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+.ccard h3 { font: 700 12.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; margin: 14px 0 0; }
+.ccard h3.c-christ { color: var(--accent); } .ccard h3.c-praise { color: var(--j6); } .ccard h3.c-against { color: var(--j4); } .ccard h3.c-counsel { color: var(--gold); } .ccard h3.c-promise { color: var(--j7); }
+.ccard .none { font-size: 14.5px; color: var(--muted); font-style: italic; margin: 6px 0 0; }
+.ccard .vq p { font-size: 16px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+<main id="main" class="fpage">
+<header class="fhead">
+  <h1>The seven churches of Revelation</h1>
+  <p>Jesus’ own words to seven churches in Asia (Revelation 2–3): how he names himself, what he praises, what he corrects, and what he promises.</p>
+</header>
+<div class="ftools"><div class="transsw"></div></div>
+<div class="cw">
+  <div class="panel mapbox">
+    <svg id="cmap" viewBox="0 0 900 700" role="img" aria-label="Map of the seven churches of Revelation in western Türkiye, with Patmos"></svg>
+    <div class="mapcap">The churches are numbered in the order of Revelation 1:11, which follows a circular road through the province of Asia. Tap a city.</div>
+  </div>
+  <div class="panel">
+    <table class="matrix" id="matrix"><thead><tr><th>Church</th><th>Praise</th><th>Correction</th><th>Promise</th></tr></thead><tbody></tbody></table>
+    <p class="small">Smyrna and Philadelphia receive no correction; Laodicea receives no praise.</p>
+  </div>
+</div>
+<div class="cards" id="cards"></div>
+<div class="fnote">
+  <p>John received the Revelation on the island of Patmos (Revelation 1:9–11). The modern names are the towns at or beside each ancient site.</p>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/site.js?v=2f90ed2e"></script>
+<script src="assets/verses.js?v=498be3e8"></script>
+<script src="assets/sevenchurches.js?v=3787dede"></script>
+</body>
+</html>

@@ -1,0 +1,1166 @@
+{
+ "stages": {
+  "birth": "Birth and family line",
+  "ministry": "Ministry",
+  "death": "Death",
+  "risen": "Resurrection and reign"
+ },
+ "books": [
+  {
+   "n": "Genesis",
+   "x0": 0.0,
+   "x1": 0.04205,
+   "ot": true
+  },
+  {
+   "n": "Exodus",
+   "x0": 0.04205,
+   "x1": 0.07569,
+   "ot": true
+  },
+  {
+   "n": "Leviticus",
+   "x0": 0.07569,
+   "x1": 0.0984,
+   "ot": true
+  },
+  {
+   "n": "Numbers",
+   "x0": 0.0984,
+   "x1": 0.12868,
+   "ot": true
+  },
+  {
+   "n": "Deuteronomy",
+   "x0": 0.12868,
+   "x1": 0.15728,
+   "ot": true
+  },
+  {
+   "n": "Joshua",
+   "x0": 0.15728,
+   "x1": 0.17746,
+   "ot": true
+  },
+  {
+   "n": "Judges",
+   "x0": 0.17746,
+   "x1": 0.19512,
+   "ot": true
+  },
+  {
+   "n": "Ruth",
+   "x0": 0.19512,
+   "x1": 0.19849,
+   "ot": true
+  },
+  {
+   "n": "1 Samuel",
+   "x0": 0.19849,
+   "x1": 0.22456,
+   "ot": true
+  },
+  {
+   "n": "2 Samuel",
+   "x0": 0.22456,
+   "x1": 0.24474,
+   "ot": true
+  },
+  {
+   "n": "1 Kings",
+   "x0": 0.24474,
+   "x1": 0.26325,
+   "ot": true
+  },
+  {
+   "n": "2 Kings",
+   "x0": 0.26325,
+   "x1": 0.28427,
+   "ot": true
+  },
+  {
+   "n": "1 Chronicles",
+   "x0": 0.28427,
+   "x1": 0.30866,
+   "ot": true
+  },
+  {
+   "n": "2 Chronicles",
+   "x0": 0.30866,
+   "x1": 0.33894,
+   "ot": true
+  },
+  {
+   "n": "Ezra",
+   "x0": 0.33894,
+   "x1": 0.34735,
+   "ot": true
+  },
+  {
+   "n": "Nehemiah",
+   "x0": 0.34735,
+   "x1": 0.35828,
+   "ot": true
+  },
+  {
+   "n": "Esther",
+   "x0": 0.35828,
+   "x1": 0.36669,
+   "ot": true
+  },
+  {
+   "n": "Job",
+   "x0": 0.36669,
+   "x1": 0.40202,
+   "ot": true
+  },
+  {
+   "n": "Psalms",
+   "x0": 0.40202,
+   "x1": 0.52817,
+   "ot": true
+  },
+  {
+   "n": "Proverbs",
+   "x0": 0.52817,
+   "x1": 0.55425,
+   "ot": true
+  },
+  {
+   "n": "Ecclesiastes",
+   "x0": 0.55425,
+   "x1": 0.56434,
+   "ot": true
+  },
+  {
+   "n": "Song of Solomon",
+   "x0": 0.56434,
+   "x1": 0.57107,
+   "ot": true
+  },
+  {
+   "n": "Isaiah",
+   "x0": 0.57107,
+   "x1": 0.62658,
+   "ot": true
+  },
+  {
+   "n": "Jeremiah",
+   "x0": 0.62658,
+   "x1": 0.67031,
+   "ot": true
+  },
+  {
+   "n": "Lamentations",
+   "x0": 0.67031,
+   "x1": 0.67452,
+   "ot": true
+  },
+  {
+   "n": "Ezekiel",
+   "x0": 0.67452,
+   "x1": 0.71489,
+   "ot": true
+  },
+  {
+   "n": "Daniel",
+   "x0": 0.71489,
+   "x1": 0.72498,
+   "ot": true
+  },
+  {
+   "n": "Hosea",
+   "x0": 0.72498,
+   "x1": 0.73675,
+   "ot": true
+  },
+  {
+   "n": "Joel",
+   "x0": 0.73675,
+   "x1": 0.73928,
+   "ot": true
+  },
+  {
+   "n": "Amos",
+   "x0": 0.73928,
+   "x1": 0.74685,
+   "ot": true
+  },
+  {
+   "n": "Obadiah",
+   "x0": 0.74685,
+   "x1": 0.74769,
+   "ot": true
+  },
+  {
+   "n": "Jonah",
+   "x0": 0.74769,
+   "x1": 0.75105,
+   "ot": true
+  },
+  {
+   "n": "Micah",
+   "x0": 0.75105,
+   "x1": 0.75694,
+   "ot": true
+  },
+  {
+   "n": "Nahum",
+   "x0": 0.75694,
+   "x1": 0.75946,
+   "ot": true
+  },
+  {
+   "n": "Habakkuk",
+   "x0": 0.75946,
+   "x1": 0.76198,
+   "ot": true
+  },
+  {
+   "n": "Zephaniah",
+   "x0": 0.76198,
+   "x1": 0.76451,
+   "ot": true
+  },
+  {
+   "n": "Haggai",
+   "x0": 0.76451,
+   "x1": 0.76619,
+   "ot": true
+  },
+  {
+   "n": "Zechariah",
+   "x0": 0.76619,
+   "x1": 0.77796,
+   "ot": true
+  },
+  {
+   "n": "Malachi",
+   "x0": 0.77796,
+   "x1": 0.78133,
+   "ot": true
+  },
+  {
+   "n": "Matthew",
+   "x0": 0.78133,
+   "x1": 0.80488,
+   "ot": false
+  },
+  {
+   "n": "Mark",
+   "x0": 0.80488,
+   "x1": 0.81833,
+   "ot": false
+  },
+  {
+   "n": "Luke",
+   "x0": 0.81833,
+   "x1": 0.83852,
+   "ot": false
+  },
+  {
+   "n": "John",
+   "x0": 0.83852,
+   "x1": 0.85618,
+   "ot": false
+  },
+  {
+   "n": "Acts",
+   "x0": 0.85618,
+   "x1": 0.87973,
+   "ot": false
+  },
+  {
+   "n": "Romans",
+   "x0": 0.87973,
+   "x1": 0.89319,
+   "ot": false
+  },
+  {
+   "n": "1 Corinthians",
+   "x0": 0.89319,
+   "x1": 0.90664,
+   "ot": false
+  },
+  {
+   "n": "2 Corinthians",
+   "x0": 0.90664,
+   "x1": 0.91758,
+   "ot": false
+  },
+  {
+   "n": "Galatians",
+   "x0": 0.91758,
+   "x1": 0.92262,
+   "ot": false
+  },
+  {
+   "n": "Ephesians",
+   "x0": 0.92262,
+   "x1": 0.92767,
+   "ot": false
+  },
+  {
+   "n": "Philippians",
+   "x0": 0.92767,
+   "x1": 0.93103,
+   "ot": false
+  },
+  {
+   "n": "Colossians",
+   "x0": 0.93103,
+   "x1": 0.9344,
+   "ot": false
+  },
+  {
+   "n": "1 Thessalonians",
+   "x0": 0.9344,
+   "x1": 0.9386,
+   "ot": false
+  },
+  {
+   "n": "2 Thessalonians",
+   "x0": 0.9386,
+   "x1": 0.94113,
+   "ot": false
+  },
+  {
+   "n": "1 Timothy",
+   "x0": 0.94113,
+   "x1": 0.94617,
+   "ot": false
+  },
+  {
+   "n": "2 Timothy",
+   "x0": 0.94617,
+   "x1": 0.94954,
+   "ot": false
+  },
+  {
+   "n": "Titus",
+   "x0": 0.94954,
+   "x1": 0.95206,
+   "ot": false
+  },
+  {
+   "n": "Philemon",
+   "x0": 0.95206,
+   "x1": 0.9529,
+   "ot": false
+  },
+  {
+   "n": "Hebrews",
+   "x0": 0.9529,
+   "x1": 0.96384,
+   "ot": false
+  },
+  {
+   "n": "James",
+   "x0": 0.96384,
+   "x1": 0.96804,
+   "ot": false
+  },
+  {
+   "n": "1 Peter",
+   "x0": 0.96804,
+   "x1": 0.97225,
+   "ot": false
+  },
+  {
+   "n": "2 Peter",
+   "x0": 0.97225,
+   "x1": 0.97477,
+   "ot": false
+  },
+  {
+   "n": "1 John",
+   "x0": 0.97477,
+   "x1": 0.97897,
+   "ot": false
+  },
+  {
+   "n": "2 John",
+   "x0": 0.97897,
+   "x1": 0.97981,
+   "ot": false
+  },
+  {
+   "n": "3 John",
+   "x0": 0.97981,
+   "x1": 0.98066,
+   "ot": false
+  },
+  {
+   "n": "Jude",
+   "x0": 0.98066,
+   "x1": 0.9815,
+   "ot": false
+  },
+  {
+   "n": "Revelation",
+   "x0": 0.9815,
+   "x1": 1.0,
+   "ot": false
+  }
+ ],
+ "items": [
+  {
+   "t": "Born of a virgin",
+   "stage": "birth",
+   "ot": {
+    "ref": "Isaiah 7:14",
+    "kjv": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+    "web": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel."
+   },
+   "otpos": 0.57653,
+   "nt": [
+    {
+     "ref": "Matthew 1:22–23",
+     "kjv": "Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying, Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+     "web": "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel;” which is, being interpreted, “God with us.”"
+    }
+   ],
+   "ntpos": [
+    0.78175
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "Born in Bethlehem",
+   "stage": "birth",
+   "ot": {
+    "ref": "Micah 5:2",
+    "kjv": "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+    "web": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel; whose goings out are from of old, from ancient times."
+   },
+   "otpos": 0.75484,
+   "nt": [
+    {
+     "ref": "Matthew 2:5–6",
+     "kjv": "And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet, And thou Bethlehem, in the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.",
+     "web": "They said to him, “In Bethlehem of Judea, for this is written through the prophet, ‘You Bethlehem, land of Judah, are in no way least among the princes of Judah: for out of you shall come a governor, who shall shepherd my people, Israel.’ ”"
+    }
+   ],
+   "ntpos": [
+    0.78259
+   ],
+   "how": "thus it is written by the prophet",
+   "note": null
+  },
+  {
+   "t": "Called out of Egypt",
+   "stage": "birth",
+   "ot": {
+    "ref": "Hosea 11:1",
+    "kjv": "When Israel was a child, then I loved him, and called my son out of Egypt.",
+    "web": "“When Israel was a child, then I loved him, and called my son out of Egypt.”"
+   },
+   "otpos": 0.73381,
+   "nt": [
+    {
+     "ref": "Matthew 2:15",
+     "kjv": "And was there until the death of Herod: that it might be fulfilled which was spoken of the Lord by the prophet, saying, Out of Egypt have I called my son.",
+     "web": "and was there until the death of Herod; that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”"
+    }
+   ],
+   "ntpos": [
+    0.78259
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "Weeping in Ramah",
+   "stage": "birth",
+   "ot": {
+    "ref": "Jeremiah 31:15",
+    "kjv": "Thus saith the LORD; A voice was heard in Ramah, lamentation, and bitter weeping; Rahel weeping for her children refused to be comforted for her children, because they were not.",
+    "web": "Yahweh says: “A voice is heard in Ramah, lamentation and bitter weeping, Rachel weeping for her children. She refuses to be comforted for her children, because they are no more.”"
+   },
+   "otpos": 0.65223,
+   "nt": [
+    {
+     "ref": "Matthew 2:17–18",
+     "kjv": "Then was fulfilled that which was spoken by Jeremy the prophet, saying, In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.",
+     "web": "Then that which was spoken by Jeremiah the prophet was fulfilled, saying, “A voice was heard in Ramah, lamentation, weeping and great mourning, Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"
+    }
+   ],
+   "ntpos": [
+    0.78259
+   ],
+   "how": "then was fulfilled",
+   "note": null
+  },
+  {
+   "t": "A seed of Abraham to bless all nations",
+   "stage": "birth",
+   "ot": {
+    "ref": "Genesis 22:18",
+    "kjv": "And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.",
+    "web": "“All the nations of the earth will be blessed by your offspring, because you have obeyed my voice.’ ”"
+   },
+   "otpos": 0.01808,
+   "nt": [
+    {
+     "ref": "Galatians 3:16",
+     "kjv": "Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ.",
+     "web": "Now the promises were spoken to Abraham and to his offspring. He doesn’t say, “To descendants”, as of many, but as of one, “To your offspring”, which is Christ."
+    }
+   ],
+   "ntpos": [
+    0.91968
+   ],
+   "how": "which is Christ",
+   "note": null
+  },
+  {
+   "t": "A son of David on an everlasting throne",
+   "stage": "birth",
+   "ot": {
+    "ref": "2 Samuel 7:12–13",
+    "kjv": "And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. He shall build an house for my name, and I will stablish the throne of his kingdom for ever.",
+    "web": "When your days are fulfilled, and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom. He will build a house for my name, and I will establish the throne of his kingdom forever."
+   },
+   "otpos": 0.23003,
+   "nt": [
+    {
+     "ref": "Luke 1:31–33",
+     "kjv": "And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.",
+     "web": "“Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’ He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, and he will reign over the house of Jacob forever. There will be no end to his Kingdom.”"
+    },
+    {
+     "ref": "Acts 13:22–23",
+     "kjv": "And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will. Of this man’s seed hath God according to his promise raised unto Israel a Saviour, Jesus:",
+     "web": "When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’ From this man’s offspring, God has brought salvation to Israel according to his promise,"
+    }
+   ],
+   "ntpos": [
+    0.81876,
+    0.86669
+   ],
+   "how": "of this man's seed hath God according to his promise raised unto Israel a Saviour",
+   "note": null
+  },
+  {
+   "t": "A messenger prepares the way",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Malachi 3:1",
+    "kjv": "Behold, I will send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts.",
+    "web": "“Behold, I send my messenger, and he will prepare the way before me; and the Lord, whom you seek, will suddenly come to his temple; and the messenger of the covenant, whom you desire, behold, he comes!” says Yahweh of Armies."
+   },
+   "otpos": 0.78007,
+   "nt": [
+    {
+     "ref": "Mark 1:2",
+     "kjv": "As it is written in the prophets, Behold, I send my messenger before thy face, which shall prepare thy way before thee.",
+     "web": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:”"
+    },
+    {
+     "ref": "Matthew 11:10",
+     "kjv": "For this is he, of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee.",
+     "web": "For this is he, of whom it is written, ‘Behold, I send my messenger before your face, who will prepare your way before you.’"
+    }
+   ],
+   "ntpos": [
+    0.8053,
+    0.79016
+   ],
+   "how": "as it is written in the prophets",
+   "note": null
+  },
+  {
+   "t": "A voice crying in the wilderness",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Isaiah 40:3",
+    "kjv": "The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God.",
+    "web": "The voice of one who calls out, “Prepare the way of Yahweh in the wilderness! Make a level highway in the desert for our God.”"
+   },
+   "otpos": 0.60429,
+   "nt": [
+    {
+     "ref": "Matthew 3:3",
+     "kjv": "For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.",
+     "web": "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”"
+    },
+    {
+     "ref": "John 1:23",
+     "kjv": "He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.",
+     "web": "He said, “I am the voice of one crying in the wilderness, ‘Make straight the way of the Lord,’ as Isaiah the prophet said.”"
+    }
+   ],
+   "ntpos": [
+    0.78343,
+    0.83894
+   ],
+   "how": "this is he that was spoken of",
+   "note": null
+  },
+  {
+   "t": "A great light in Galilee",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Isaiah 9:1–2",
+    "kjv": "Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations. The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.",
+    "web": "But there shall be no more gloom for her who was in anguish. In the former time, he brought into contempt the land of Zebulun and the land of Naphtali; but in the latter time he has made it glorious, by the way of the sea, beyond the Jordan, Galilee of the nations. The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death."
+   },
+   "otpos": 0.57822,
+   "nt": [
+    {
+     "ref": "Matthew 4:14–16",
+     "kjv": "That it might be fulfilled which was spoken by Esaias the prophet, saying, The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles; The people which sat in darkness saw great light; and to them which sat in the region and shadow of death light is sprung up.",
+     "web": "that it might be fulfilled which was spoken through Isaiah the prophet, saying, “The land of Zebulun and the land of Naphtali, toward the sea, beyond the Jordan, Galilee of the Gentiles, the people who sat in darkness saw a great light, to those who sat in the region and shadow of death, to them light has dawned.”"
+    }
+   ],
+   "ntpos": [
+    0.78427
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "Anointed to preach good tidings",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Isaiah 61:1–2",
+    "kjv": "The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn;",
+    "web": "The Lord Yahweh’s Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, to proclaim the year of Yahweh’s favor and the day of vengeance of our God, to comfort all who mourn,"
+   },
+   "otpos": 0.62195,
+   "nt": [
+    {
+     "ref": "Luke 4:17–21",
+     "kjv": "And there was delivered unto him the book of the prophet Esaias. And when he had opened the book, he found the place where it was written, The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, To preach the acceptable year of the Lord. And he closed the book, and he gave it again to the minister, and sat down. And the eyes of all them that were in the synagogue were fastened on him. And he began to say unto them, This day is this scripture fulfilled in your ears.",
+     "web": "The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written, “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, and to proclaim the acceptable year of the Lord.” He closed the book, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fastened on him. He began to tell them, “Today, this Scripture has been fulfilled in your hearing.”"
+    }
+   ],
+   "ntpos": [
+    0.82128
+   ],
+   "how": "This day is this scripture fulfilled in your ears",
+   "note": null
+  },
+  {
+   "t": "He bore our sicknesses",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Isaiah 53:4",
+    "kjv": "Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.",
+    "web": "Surely he has borne our sickness and carried our suffering; yet we considered him plagued, struck by God, and afflicted."
+   },
+   "otpos": 0.61522,
+   "nt": [
+    {
+     "ref": "Matthew 8:16–17",
+     "kjv": "When the even was come, they brought unto him many that were possessed with devils: and he cast out the spirits with his word, and healed all that were sick: That it might be fulfilled which was spoken by Esaias the prophet, saying, Himself took our infirmities, and bare our sicknesses.",
+     "web": "When evening came, they brought to him many possessed with demons. He cast out the spirits with a word, and healed all who were sick; that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities, and bore our diseases.”"
+    }
+   ],
+   "ntpos": [
+    0.78764
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "God's chosen servant",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Isaiah 42:1–4",
+    "kjv": "Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles. He shall not cry, nor lift up, nor cause his voice to be heard in the street. A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth. He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law.",
+    "web": "“Behold, my servant, whom I uphold, my chosen, in whom my soul delights: I have put my Spirit on him. He will bring justice to the nations. He will not shout, nor raise his voice, nor cause it to be heard in the street. He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice. He will not fail nor be discouraged, until he has set justice in the earth, and the islands wait for his law.”"
+   },
+   "otpos": 0.60597,
+   "nt": [
+    {
+     "ref": "Matthew 12:17–21",
+     "kjv": "That it might be fulfilled which was spoken by Esaias the prophet, saying, Behold my servant, whom I have chosen; my beloved, in whom my soul is well pleased: I will put my spirit upon him, and he shall shew judgment to the Gentiles. He shall not strive, nor cry; neither shall any man hear his voice in the streets. A bruised reed shall he not break, and smoking flax shall he not quench, till he send forth judgment unto victory. And in his name shall the Gentiles trust.",
+     "web": "that it might be fulfilled which was spoken through Isaiah the prophet, saying, “Behold, my servant whom I have chosen; my beloved in whom my soul is well pleased: I will put my Spirit on him. He will proclaim justice to the nations. He will not strive, nor shout; neither will anyone hear his voice in the streets. He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory. In his name, the nations will hope.”"
+    }
+   ],
+   "ntpos": [
+    0.791
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "He speaks in parables",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Psalm 78:2",
+    "kjv": "I will open my mouth in a parable: I will utter dark sayings of old:",
+    "web": "I will open my mouth in a parable. I will utter dark sayings of old,"
+   },
+   "otpos": 0.4672,
+   "nt": [
+    {
+     "ref": "Matthew 13:34–35",
+     "kjv": "All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them: That it might be fulfilled which was spoken by the prophet, saying, I will open my mouth in parables; I will utter things which have been kept secret from the foundation of the world.",
+     "web": "Jesus spoke all these things in parables to the multitudes; and without a parable, he didn’t speak to them, that it might be fulfilled which was spoken through the prophet, saying, “I will open my mouth in parables; I will utter things hidden from the foundation of the world.”"
+    }
+   ],
+   "ntpos": [
+    0.79184
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "Zeal for God's house",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Psalm 69:9",
+    "kjv": "For the zeal of thine house hath eaten me up; and the reproaches of them that reproached thee are fallen upon me.",
+    "web": "For the zeal of your house consumes me. The reproaches of those who reproach you have fallen on me."
+   },
+   "otpos": 0.45963,
+   "nt": [
+    {
+     "ref": "John 2:17",
+     "kjv": "And his disciples remembered that it was written, The zeal of thine house hath eaten me up.",
+     "web": "His disciples remembered that it was written, “Zeal for your house will eat me up.”"
+    }
+   ],
+   "ntpos": [
+    0.83978
+   ],
+   "how": "his disciples remembered that it was written",
+   "note": null
+  },
+  {
+   "t": "A prophet like Moses",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Deuteronomy 18:15",
+    "kjv": "The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken;",
+    "web": "Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him."
+   },
+   "otpos": 0.1434,
+   "nt": [
+    {
+     "ref": "Acts 3:20–22",
+     "kjv": "And he shall send Jesus Christ, which before was preached unto you: Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began. For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you.",
+     "web": "and that he may send Christ Jesus, who was ordained for you before, whom heaven must receive until the times of restoration of all things, which God spoke long ago by the mouth of his holy prophets. For Moses indeed said to the fathers, ‘The Lord God will raise up a prophet for you from among your brothers, like me. You shall listen to him in all things whatever he says to you."
+    }
+   ],
+   "ntpos": [
+    0.85828
+   ],
+   "how": "Moses truly said unto the fathers",
+   "note": null
+  },
+  {
+   "t": "Three days in the heart of the earth",
+   "stage": "ministry",
+   "ot": {
+    "ref": "Jonah 1:17",
+    "kjv": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+    "web": "Yahweh prepared a great fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights."
+   },
+   "otpos": 0.74811,
+   "nt": [
+    {
+     "ref": "Matthew 12:40",
+     "kjv": "For as Jonas was three days and three nights in the whale’s belly; so shall the Son of man be three days and three nights in the heart of the earth.",
+     "web": "For as Jonah was three days and three nights in the belly of the whale, so will the Son of Man be three days and three nights in the heart of the earth."
+    }
+   ],
+   "ntpos": [
+    0.791
+   ],
+   "how": "as Jonas was",
+   "note": "Jesus himself draws the comparison."
+  },
+  {
+   "t": "The king comes riding on a donkey",
+   "stage": "death",
+   "ot": {
+    "ref": "Zechariah 9:9",
+    "kjv": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+    "web": "Rejoice greatly, daughter of Zion! Shout, daughter of Jerusalem! Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey."
+   },
+   "otpos": 0.77334,
+   "nt": [
+    {
+     "ref": "Matthew 21:4–5",
+     "kjv": "All this was done, that it might be fulfilled which was spoken by the prophet, saying, Tell ye the daughter of Sion, Behold, thy King cometh unto thee, meek, and sitting upon an ass, and a colt the foal of an ass.",
+     "web": "All this was done, that it might be fulfilled which was spoken through the prophet, saying, “Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"
+    },
+    {
+     "ref": "John 12:14–15",
+     "kjv": "And Jesus, when he had found a young ass, sat thereon; as it is written, Fear not, daughter of Sion: behold, thy King cometh, sitting on an ass’s colt.",
+     "web": "Jesus, having found a young donkey, sat on it. As it is written, “Don’t be afraid, daughter of Zion. Behold, your King comes, sitting on a donkey’s colt.”"
+    }
+   ],
+   "ntpos": [
+    0.79857,
+    0.84819
+   ],
+   "how": "that it might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "The rejected stone becomes the head of the corner",
+   "stage": "death",
+   "ot": {
+    "ref": "Psalm 118:22",
+    "kjv": "The stone which the builders refused is become the head stone of the corner.",
+    "web": "The stone which the builders rejected has become the cornerstone."
+   },
+   "otpos": 0.50084,
+   "nt": [
+    {
+     "ref": "Matthew 21:42",
+     "kjv": "Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord’s doing, and it is marvellous in our eyes?",
+     "web": "Jesus said to them, “Did you never read in the Scriptures, ‘The stone which the builders rejected was made the head of the corner. This was from the Lord. It is marvelous in our eyes?’”"
+    },
+    {
+     "ref": "Acts 4:10–11",
+     "kjv": "Be it known unto you all, and to all the people of Israel, that by the name of Jesus Christ of Nazareth, whom ye crucified, whom God raised from the dead, even by him doth this man stand here before you whole. This is the stone which was set at nought of you builders, which is become the head of the corner.",
+     "web": "may it be known to you all, and to all the people of Israel, that in the name of Jesus Christ of Nazareth, whom you crucified, whom God raised from the dead, this man stands here before you whole in him. He is ‘the stone which was regarded as worthless by you, the builders, which has become the head of the corner.’"
+    },
+    {
+     "ref": "1 Peter 2:7",
+     "kjv": "Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,",
+     "web": "For you who believe therefore is the honor, but for those who are disobedient, “The stone which the builders rejected has become the chief cornerstone,”"
+    }
+   ],
+   "ntpos": [
+    0.79857,
+    0.85913,
+    0.9693
+   ],
+   "how": "did ye never read in the scriptures",
+   "note": null
+  },
+  {
+   "t": "Betrayed by a close friend",
+   "stage": "death",
+   "ot": {
+    "ref": "Psalm 41:9",
+    "kjv": "Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.",
+    "web": "Yes, my own familiar friend, in whom I trusted, who ate bread with me, has lifted up his heel against me."
+   },
+   "otpos": 0.43608,
+   "nt": [
+    {
+     "ref": "John 13:18",
+     "kjv": "I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me.",
+     "web": "I don’t speak concerning all of you. I know whom I have chosen. But that the Scripture may be fulfilled, ‘He who eats bread with me has lifted up his heel against me.’"
+    }
+   ],
+   "ntpos": [
+    0.84903
+   ],
+   "how": "that the scripture may be fulfilled",
+   "note": null
+  },
+  {
+   "t": "Thirty pieces of silver",
+   "stage": "death",
+   "ot": {
+    "ref": "Zechariah 11:12–13",
+    "kjv": "And I said unto them, If ye think good, give me my price; and if not, forbear. So they weighed for my price thirty pieces of silver. And the LORD said unto me, Cast it unto the potter: a goodly price that I was prised at of them. And I took the thirty pieces of silver, and cast them to the potter in the house of the LORD.",
+    "web": "I said to them, “If you think it best, give me my wages; and if not, keep them.” So they weighed for my wages thirty pieces of silver. Yahweh said to me, “Throw it to the potter, the handsome price that I was valued at by them!” I took the thirty pieces of silver, and threw them to the potter, in Yahweh’s house."
+   },
+   "otpos": 0.77502,
+   "nt": [
+    {
+     "ref": "Matthew 27:9–10",
+     "kjv": "Then was fulfilled that which was spoken by Jeremy the prophet, saying, And they took the thirty pieces of silver, the price of him that was valued, whom they of the children of Israel did value; And gave them for the potter’s field, as the Lord appointed me.",
+     "web": "Then that which was spoken through Jeremiah the prophet was fulfilled, saying, “They took the thirty pieces of silver, the price of him upon whom a price had been set, whom some of the children of Israel priced, and they gave them for the potter’s field, as the Lord commanded me.”"
+    }
+   ],
+   "ntpos": [
+    0.80362
+   ],
+   "how": "then was fulfilled",
+   "note": "Matthew names Jeremiah; the words are closest to Zechariah 11:12–13, combined with Jeremiah's field purchase (Jeremiah 32:6–9)."
+  },
+  {
+   "t": "The shepherd struck, the sheep scattered",
+   "stage": "death",
+   "ot": {
+    "ref": "Zechariah 13:7",
+    "kjv": "Awake, O sword, against my shepherd, and against the man that is my fellow, saith the LORD of hosts: smite the shepherd, and the sheep shall be scattered: and I will turn mine hand upon the little ones.",
+    "web": "“Awake, sword, against my shepherd, and against the man who is close to me,” says Yahweh of Armies. “Strike the shepherd, and the sheep will be scattered; and I will turn my hand against the little ones.”"
+   },
+   "otpos": 0.7767,
+   "nt": [
+    {
+     "ref": "Matthew 26:31",
+     "kjv": "Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad.",
+     "web": "Then Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep of the flock will be scattered.’”"
+    }
+   ],
+   "ntpos": [
+    0.80278
+   ],
+   "how": "for it is written",
+   "note": null
+  },
+  {
+   "t": "Numbered with the transgressors",
+   "stage": "death",
+   "ot": {
+    "ref": "Isaiah 53:12",
+    "kjv": "Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors.",
+    "web": "Therefore I will give him a portion with the great. He will divide the plunder with the strong; because he poured out his soul to death and was counted with the transgressors; yet he bore the sins of many and made intercession for the transgressors."
+   },
+   "otpos": 0.61522,
+   "nt": [
+    {
+     "ref": "Luke 22:37",
+     "kjv": "For I say unto you, that this that is written must yet be accomplished in me, And he was reckoned among the transgressors: for the things concerning me have an end.",
+     "web": "“For I tell you that this which is written must still be fulfilled in me: ‘He was counted with transgressors.’ For that which concerns me has an end.”"
+    }
+   ],
+   "ntpos": [
+    0.83642
+   ],
+   "how": "this that is written must yet be accomplished in me",
+   "note": null
+  },
+  {
+   "t": "Led as a lamb to the slaughter",
+   "stage": "death",
+   "ot": {
+    "ref": "Isaiah 53:7–8",
+    "kjv": "He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth. He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken.",
+    "web": "He was oppressed, yet when he was afflicted he didn’t open his mouth. As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth. He was taken away by oppression and judgment. As for his generation, who considered that he was cut off out of the land of the living and stricken for the disobedience of my people?"
+   },
+   "otpos": 0.61522,
+   "nt": [
+    {
+     "ref": "Acts 8:32–35",
+     "kjv": "The place of the scripture which he read was this, He was led as a sheep to the slaughter; and like a lamb dumb before his shearer, so opened he not his mouth: In his humiliation his judgment was taken away: and who shall declare his generation? for his life is taken from the earth. And the eunuch answered Philip, and said, I pray thee, of whom speaketh the prophet this? of himself, or of some other man? Then Philip opened his mouth, and began at the same scripture, and preached unto him Jesus.",
+     "web": "Now the passage of the Scripture which he was reading was this, “He was led as a sheep to the slaughter. As a lamb before his shearer is silent, so he doesn’t open his mouth. In his humiliation, his judgment was taken away. Who will declare His generation? For his life is taken from the earth.” The eunuch answered Philip, “Who is the prophet talking about? About himself, or about someone else?” Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus."
+    }
+   ],
+   "ntpos": [
+    0.86249
+   ],
+   "how": "and preached unto him Jesus",
+   "note": null
+  },
+  {
+   "t": "Wounded for our transgressions",
+   "stage": "death",
+   "ot": {
+    "ref": "Isaiah 53:5",
+    "kjv": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+    "web": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
+   },
+   "otpos": 0.61522,
+   "nt": [
+    {
+     "ref": "1 Peter 2:24",
+     "kjv": "Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed.",
+     "web": "He himself bore our sins in his body on the tree, that we, having died to sins, might live to righteousness. You were healed by his wounds."
+    }
+   ],
+   "ntpos": [
+    0.9693
+   ],
+   "how": "by whose stripes ye were healed",
+   "note": null
+  },
+  {
+   "t": "They parted my garments",
+   "stage": "death",
+   "ot": {
+    "ref": "Psalm 22:18",
+    "kjv": "They part my garments among them, and cast lots upon my vesture.",
+    "web": "They divide my garments among them. They cast lots for my clothing."
+   },
+   "otpos": 0.4201,
+   "nt": [
+    {
+     "ref": "John 19:23–24",
+     "kjv": "Then the soldiers, when they had crucified Jesus, took his garments, and made four parts, to every soldier a part; and also his coat: now the coat was without seam, woven from the top throughout. They said therefore among themselves, Let us not rend it, but cast lots for it, whose it shall be: that the scripture might be fulfilled, which saith, They parted my raiment among them, and for my vesture they did cast lots. These things therefore the soldiers did.",
+     "web": "Then the soldiers, when they had crucified Jesus, took his garments and made four parts, to every soldier a part; and also the coat. Now the coat was without seam, woven from the top throughout. Then they said to one another, “Let’s not tear it, but cast lots for it to decide whose it will be,” that the Scripture might be fulfilled, which says, “They parted my garments among them. For my cloak they cast lots.” Therefore the soldiers did these things."
+    }
+   ],
+   "ntpos": [
+    0.85408
+   ],
+   "how": "that the scripture might be fulfilled",
+   "note": null
+  },
+  {
+   "t": "My God, why hast thou forsaken me?",
+   "stage": "death",
+   "ot": {
+    "ref": "Psalm 22:1",
+    "kjv": "My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring?",
+    "web": "My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?"
+   },
+   "otpos": 0.4201,
+   "nt": [
+    {
+     "ref": "Matthew 27:46",
+     "kjv": "And about the ninth hour Jesus cried with a loud voice, saying, Eli, Eli, lama sabachthani? that is to say, My God, my God, why hast thou forsaken me?",
+     "web": "About the ninth hour Jesus cried with a loud voice, saying, “Eli, Eli, lima sabachthani?” That is, “My God, my God, why have you forsaken me?”"
+    }
+   ],
+   "ntpos": [
+    0.80362
+   ],
+   "how": "Jesus cried with a loud voice",
+   "note": "Jesus speaks the opening words of Psalm 22 from the cross."
+  },
+  {
+   "t": "Not a bone broken",
+   "stage": "death",
+   "ot": {
+    "ref": "Exodus 12:46",
+    "kjv": "In one house shall it be eaten; thou shalt not carry forth ought of the flesh abroad out of the house; neither shall ye break a bone thereof.",
+    "web": "It must be eaten in one house. You shall not carry any of the meat outside of the house. Do not break any of its bones."
+   },
+   "otpos": 0.05172,
+   "nt": [
+    {
+     "ref": "John 19:36",
+     "kjv": "For these things were done, that the scripture should be fulfilled, A bone of him shall not be broken.",
+     "web": "For these things happened that the Scripture might be fulfilled, “A bone of him will not be broken.”"
+    }
+   ],
+   "ntpos": [
+    0.85408
+   ],
+   "how": "that the scripture should be fulfilled",
+   "note": "John may also have Psalm 34:20 in mind."
+  },
+  {
+   "t": "They shall look on him whom they pierced",
+   "stage": "death",
+   "ot": {
+    "ref": "Zechariah 12:10",
+    "kjv": "And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for his only son, and shall be in bitterness for him, as one that is in bitterness for his firstborn.",
+    "web": "I will pour on David’s house, and on the inhabitants of Jerusalem, the spirit of grace and of supplication; and they will look to me whom they have pierced; and they shall mourn for him, as one mourns for his only son, and will grieve bitterly for him, as one grieves for his firstborn."
+   },
+   "otpos": 0.77586,
+   "nt": [
+    {
+     "ref": "John 19:37",
+     "kjv": "And again another scripture saith, They shall look on him whom they pierced.",
+     "web": "Again another Scripture says, “They will look on him whom they pierced.”"
+    }
+   ],
+   "ntpos": [
+    0.85408
+   ],
+   "how": "another scripture saith",
+   "note": null
+  },
+  {
+   "t": "His body will not see corruption",
+   "stage": "risen",
+   "ot": {
+    "ref": "Psalm 16:10",
+    "kjv": "For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.",
+    "web": "For you will not leave my soul in Sheol, neither will you allow your holy one to see corruption."
+   },
+   "otpos": 0.41505,
+   "nt": [
+    {
+     "ref": "Acts 2:27–31",
+     "kjv": "Because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption. Thou hast made known to me the ways of life; thou shalt make me full of joy with thy countenance. Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day. Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne; He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.",
+     "web": "because you will not leave my soul in Hades, neither will you allow your Holy One to see decay. You made known to me the ways of life. You will make me full of gladness with your presence.’ “Brothers, I may tell you freely of the patriarch David, that he both died and was buried, and his tomb is with us to this day. Therefore, being a prophet, and knowing that God had sworn with an oath to him that of the fruit of his body, according to the flesh, he would raise up the Christ to sit on his throne, he foreseeing this spoke about the resurrection of the Christ, that his soul wasn’t left in Hades, and his flesh didn’t see decay.”"
+    }
+   ],
+   "ntpos": [
+    0.85744
+   ],
+   "how": "he seeing this before spake of the resurrection of Christ",
+   "note": null
+  },
+  {
+   "t": "Thou art my Son, this day have I begotten thee",
+   "stage": "risen",
+   "ot": {
+    "ref": "Psalm 2:7",
+    "kjv": "I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee.",
+    "web": "I will tell of the decree: Yahweh said to me, “You are my son. Today I have become your father.”"
+   },
+   "otpos": 0.40328,
+   "nt": [
+    {
+     "ref": "Acts 13:33",
+     "kjv": "God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee.",
+     "web": "that God has fulfilled this to us, their children, in that he raised up Jesus. As it is also written in the second psalm, ‘You are my Son. Today I have become your father.’"
+    },
+    {
+     "ref": "Hebrews 1:5",
+     "kjv": "For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee? And again, I will be to him a Father, and he shall be to me a Son?",
+     "web": "For to which of the angels did he say at any time, “You are my Son. Today I have become your father?” and again, “I will be to him a Father, and he will be to me a Son?”"
+    }
+   ],
+   "ntpos": [
+    0.86669,
+    0.95332
+   ],
+   "how": "as it is also written in the second psalm",
+   "note": null
+  },
+  {
+   "t": "Sit thou at my right hand",
+   "stage": "risen",
+   "ot": {
+    "ref": "Psalm 110:1",
+    "kjv": "The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.",
+    "web": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”"
+   },
+   "otpos": 0.49411,
+   "nt": [
+    {
+     "ref": "Matthew 22:43–45",
+     "kjv": "He saith unto them, How then doth David in spirit call him Lord, saying, The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool? If David then call him Lord, how is he his son?",
+     "web": "He said to them, “How then does David in the Spirit call him Lord, saying, ‘The Lord said to my Lord, sit on my right hand, until I make your enemies a footstool for your feet?’ “If then David calls him Lord, how is he his son?””"
+    },
+    {
+     "ref": "Acts 2:34–36",
+     "kjv": "For David is not ascended into the heavens: but he saith himself, The LORD said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool. Therefore let all the house of Israel know assuredly, that God hath made that same Jesus, whom ye have crucified, both Lord and Christ.",
+     "web": "For David didn’t ascend into the heavens, but he says himself, ‘The Lord said to my Lord, “Sit by my right hand until I make your enemies a footstool for your feet.” ’ “Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”"
+    },
+    {
+     "ref": "Hebrews 1:13",
+     "kjv": "But to which of the angels said he at any time, Sit on my right hand, until I make thine enemies thy footstool?",
+     "web": "But which of the angels has he told at any time, “Sit at my right hand, until I make your enemies the footstool of your feet?”"
+    }
+   ],
+   "ntpos": [
+    0.79941,
+    0.85744,
+    0.95332
+   ],
+   "how": "he saith himself",
+   "note": null
+  },
+  {
+   "t": "A new covenant",
+   "stage": "risen",
+   "ot": {
+    "ref": "Jeremiah 31:31–34",
+    "kjv": "Behold, the days come, saith the LORD, that I will make a new covenant with the house of Israel, and with the house of Judah: Not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which my covenant they brake, although I was an husband unto them, saith the LORD: But this shall be the covenant that I will make with the house of Israel; After those days, saith the LORD, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people. And they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me, from the least of them unto the greatest of them, saith the LORD: for I will forgive their iniquity, and I will remember their sin no more.",
+    "web": "“Behold, the days come,” says Yahweh, “that I will make a new covenant with the house of Israel, and with the house of Judah: not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which covenant of mine they broke, although I was a husband to them,” says Yahweh. “But this is the covenant that I will make with the house of Israel after those days,” says Yahweh: “I will put my law in their inward parts, and I will write it in their heart. I will be their God, and they shall be my people. They will no longer each teach his neighbor, and every man teach his brother, saying, ‘Know Yahweh;’ for they will all know me, from their least to their greatest,” says Yahweh: “for I will forgive their iniquity, and I will remember their sin no more.”"
+   },
+   "otpos": 0.65223,
+   "nt": [
+    {
+     "ref": "Hebrews 8:6–12",
+     "kjv": "But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises. For if that first covenant had been faultless, then should no place have been sought for the second. For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah: Not according to the covenant that I made with their fathers in the day when I took them by the hand to lead them out of the land of Egypt; because they continued not in my covenant, and I regarded them not, saith the Lord. For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people: And they shall not teach every man his neighbour, and every man his brother, saying, Know the Lord: for all shall know me, from the least to the greatest. For I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more.",
+     "web": "But now he has obtained a more excellent ministry, by so much as he is also the mediator of a better covenant, which on better promises has been given as law. For if that first covenant had been faultless, then no place would have been sought for a second. For finding fault with them, he said, “Behold, the days come”, says the Lord, “that I will make a new covenant with the house of Israel and with the house of Judah; not according to the covenant that I made with their fathers, in the day that I took them by the hand to lead them out of the land of Egypt; for they didn’t continue in my covenant, and I disregarded them,” says the Lord. “For this is the covenant that I will make with the house of Israel. After those days,” says the Lord; “I will put my laws into their mind, I will also write them on their heart. I will be their God, and they will be my people. They will not teach every man his fellow citizen, and every man his brother, saying, ‘Know the Lord,’ for all will know me, from their least to their greatest. For I will be merciful to their unrighteousness. I will remember their sins and lawless deeds no more.”"
+    }
+   ],
+   "ntpos": [
+    0.95921
+   ],
+   "how": "he is the mediator of a better covenant",
+   "note": null
+  }
+ ]
+}

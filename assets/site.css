@@ -91,3 +91,18 @@ html.vbs-open { overflow: hidden; }
 .vbs-type { grid-row: span 2; align-self: start; font: 600 11px/1 var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); padding-top: 4px; }
 .vbs-hint { color: var(--muted); padding: 10px; margin: 0; }
 @media print { .searchbtn, .vbsearch { display: none !important; } }
+
+/* grouped navigation */
+.sitenav .dd { position: relative; }
+.ddbtn { display: inline-flex; align-items: center; gap: 5px; padding: 8px 11px; border-radius: 8px; border: 0; background: transparent; color: var(--ink); font: 500 14.5px var(--sans); cursor: pointer; }
+.ddbtn:hover, .dd.show .ddbtn { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.dd.cur > .ddbtn { background: var(--ink); color: var(--bg); }
+.sitenav .ddm { display: none; position: absolute; top: calc(100% + 4px); left: 0; min-width: 250px; flex-direction: column; gap: 0; margin: 0; padding: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, .14); z-index: 1600; }
+.sitenav .dd.show .ddm { display: flex; }
+.sitenav .ddm a { white-space: nowrap; }
+@media (max-width: 860px) {
+  .sitenav .dd { width: 100%; }
+  .ddbtn { display: block; width: 100%; text-align: left; padding: 12px 12px 4px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); pointer-events: none; }
+  .ddbtn svg { display: none; } .dd.cur > .ddbtn { background: transparent; color: var(--muted); }
+  .sitenav .ddm, .sitenav .dd.show .ddm { display: flex; position: static; box-shadow: none; border: 0; padding: 0 0 0 8px; min-width: 0; background: transparent; }
+}

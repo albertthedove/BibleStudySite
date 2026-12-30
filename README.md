@@ -6,6 +6,7 @@ Static site (no build step). Open `index.html` through any web server, for examp
 - `index.html`, `about.html`, `privacy.html`, `terms.html`: site pages.
 - `paulmap.html`, `jesusmap.html`: journey maps. Both use `assets/journey-map.js` and read their content from `data/paul-journeys.json` and `data/jesus-journeys.json`.
 - `PaulineChurches.html`: New Testament timeline (all 27 books) and churches table. Reads `data/books.json` and `data/churches.json`. **Change a book's date in `books.json` only.**
+- `passion.html`, `harmony.html`, `sayings.html`, `prophecy.html`, `sevenchurches.html`, `covenants.html`: Life of Jesus and related pages. Each has a script of the same name in `assets/` and reads `data/passion-week.json`, `harmony.json`, `sayings.json`, `prophecies.json`, `seven-churches.json` or `covenants.json`. They share `assets/verses.js` (KJV/WEB switch, verse blocks, reference links) and `assets/features.css`. Quoted verses are stored in the data files in both the KJV and the World English Bible (both public domain); check a change against a printed Bible.
 - `genealogy.html`: "From Adam to Jesus" scroll timeline (Luke 3 and Matthew 1 toggle). Self-contained: its people, dates and captions live in the script inside the page.
 - `KingsJudaIsrael.html`: kings table; the chart is built from the table by `assets/kings-timeline.js`.
 - `BibleChronos.html`, `BooksGraphs.html`: older pages, now inside the shared shell.
