@@ -1,0 +1,980 @@
+{
+ "gospels": {
+  "m": "Matthew",
+  "k": "Mark",
+  "l": "Luke",
+  "j": "John"
+ },
+ "iam": [
+  {
+   "t": "I am the bread of life",
+   "v": {
+    "ref": "John 6:35",
+    "kjv": "And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.",
+    "web": "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.”"
+   },
+   "also": [
+    {
+     "ref": "John 6:48",
+     "kjv": "I am that bread of life.",
+     "web": "I am the bread of life."
+    },
+    {
+     "ref": "John 6:51",
+     "kjv": "I am the living bread which came down from heaven: if any man eat of this bread, he shall live for ever: and the bread that I will give is my flesh, which I will give for the life of the world.",
+     "web": "“I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”"
+    }
+   ],
+   "place": "capernaum",
+   "setting": "In the synagogue at Capernaum (John 6:59), the day after the five thousand were fed."
+  },
+  {
+   "t": "I am the light of the world",
+   "v": {
+    "ref": "John 8:12",
+    "kjv": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+    "web": "Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”"
+   },
+   "also": [
+    {
+     "ref": "John 9:5",
+     "kjv": "As long as I am in the world, I am the light of the world.",
+     "web": "“While I am in the world, I am the light of the world.”"
+    }
+   ],
+   "place": "jerusalem",
+   "setting": "In the temple treasury (John 8:20), at the feast of tabernacles."
+  },
+  {
+   "t": "Before Abraham was, I am",
+   "v": {
+    "ref": "John 8:58",
+    "kjv": "Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.",
+    "web": "Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM.”"
+   },
+   "also": [],
+   "place": "jerusalem",
+   "setting": "In the temple; the crowd took up stones (John 8:59)."
+  },
+  {
+   "t": "I am the door of the sheep",
+   "v": {
+    "ref": "John 10:7",
+    "kjv": "Then said Jesus unto them again, Verily, verily, I say unto you, I am the door of the sheep.",
+    "web": "Jesus therefore said to them again, “Most certainly, I tell you, I am the sheep’s door.”"
+   },
+   "also": [
+    {
+     "ref": "John 10:9",
+     "kjv": "I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.",
+     "web": "I am the door. If anyone enters in by me, he will be saved, and will go in and go out, and will find pasture."
+    }
+   ],
+   "place": "jerusalem",
+   "setting": "In Jerusalem, after healing the man born blind."
+  },
+  {
+   "t": "I am the good shepherd",
+   "v": {
+    "ref": "John 10:11",
+    "kjv": "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+    "web": "I am the good shepherd. The good shepherd lays down his life for the sheep."
+   },
+   "also": [
+    {
+     "ref": "John 10:14",
+     "kjv": "I am the good shepherd, and know my sheep, and am known of mine.",
+     "web": "I am the good shepherd. I know my own, and I’m known by my own;"
+    }
+   ],
+   "place": "jerusalem",
+   "setting": "The same teaching: the good shepherd gives his life for the sheep."
+  },
+  {
+   "t": "I am the resurrection, and the life",
+   "v": {
+    "ref": "John 11:25",
+    "kjv": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
+    "web": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.”"
+   },
+   "also": [],
+   "place": "bethany",
+   "setting": "To Martha at Bethany, before raising Lazarus."
+  },
+  {
+   "t": "I am the way, the truth, and the life",
+   "v": {
+    "ref": "John 14:6",
+    "kjv": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+    "web": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.”"
+   },
+   "also": [],
+   "place": "jerusalem",
+   "setting": "To Thomas, in the upper room on the night of the Last Supper."
+  },
+  {
+   "t": "I am the true vine",
+   "v": {
+    "ref": "John 15:1",
+    "kjv": "I am the true vine, and my Father is the husbandman.",
+    "web": "“I am the true vine, and my Father is the farmer.”"
+   },
+   "also": [
+    {
+     "ref": "John 15:5",
+     "kjv": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
+     "web": "I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing."
+    }
+   ],
+   "place": "jerusalem",
+   "setting": "The same night, in his farewell teaching."
+  }
+ ],
+ "miracles": [
+  {
+   "t": "Water turned into wine",
+   "refs": {
+    "j": [
+     "John 2:1–11"
+    ]
+   },
+   "place": "cana",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "A royal official's son healed from a distance",
+   "refs": {
+    "j": [
+     "John 4:46–54"
+    ]
+   },
+   "place": "cana",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A great catch of fish",
+   "refs": {
+    "l": [
+     "Luke 5:1–11"
+    ]
+   },
+   "place": "tabgha",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "An unclean spirit cast out in the synagogue",
+   "refs": {
+    "k": [
+     "Mark 1:23–28"
+    ],
+    "l": [
+     "Luke 4:33–37"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "deliverance",
+   "note": null
+  },
+  {
+   "t": "Peter's mother-in-law healed",
+   "refs": {
+    "m": [
+     "Matthew 8:14–15"
+    ],
+    "k": [
+     "Mark 1:29–31"
+    ],
+    "l": [
+     "Luke 4:38–39"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A leper cleansed",
+   "refs": {
+    "m": [
+     "Matthew 8:2–4"
+    ],
+    "k": [
+     "Mark 1:40–45"
+    ],
+    "l": [
+     "Luke 5:12–16"
+    ]
+   },
+   "place": null,
+   "where": "Galilee",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A paralysed man healed",
+   "refs": {
+    "m": [
+     "Matthew 9:2–8"
+    ],
+    "k": [
+     "Mark 2:3–12"
+    ],
+    "l": [
+     "Luke 5:18–26"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A man healed at the pool of Bethesda",
+   "refs": {
+    "j": [
+     "John 5:1–9"
+    ]
+   },
+   "place": "jerusalem",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A withered hand restored",
+   "refs": {
+    "m": [
+     "Matthew 12:9–13"
+    ],
+    "k": [
+     "Mark 3:1–5"
+    ],
+    "l": [
+     "Luke 6:6–10"
+    ]
+   },
+   "place": null,
+   "where": "a synagogue in Galilee",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A centurion's servant healed",
+   "refs": {
+    "m": [
+     "Matthew 8:5–13"
+    ],
+    "l": [
+     "Luke 7:1–10"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A widow's son raised",
+   "refs": {
+    "l": [
+     "Luke 7:11–17"
+    ]
+   },
+   "place": "nain",
+   "where": null,
+   "kind": "raising",
+   "note": null
+  },
+  {
+   "t": "The storm calmed",
+   "refs": {
+    "m": [
+     "Matthew 8:23–27"
+    ],
+    "k": [
+     "Mark 4:35–41"
+    ],
+    "l": [
+     "Luke 8:22–25"
+    ]
+   },
+   "place": null,
+   "where": "Sea of Galilee",
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "Demons sent into the pigs",
+   "refs": {
+    "m": [
+     "Matthew 8:28–34"
+    ],
+    "k": [
+     "Mark 5:1–20"
+    ],
+    "l": [
+     "Luke 8:26–39"
+    ]
+   },
+   "place": "gerasenes",
+   "where": null,
+   "kind": "deliverance",
+   "note": "Matthew mentions two men; Mark and Luke focus on one."
+  },
+  {
+   "t": "A woman healed by touching his garment",
+   "refs": {
+    "m": [
+     "Matthew 9:20–22"
+    ],
+    "k": [
+     "Mark 5:25–34"
+    ],
+    "l": [
+     "Luke 8:43–48"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "Jairus's daughter raised",
+   "refs": {
+    "m": [
+     "Matthew 9:18–19",
+     "Matthew 9:23–26"
+    ],
+    "k": [
+     "Mark 5:22–24",
+     "Mark 5:35–43"
+    ],
+    "l": [
+     "Luke 8:41–42",
+     "Luke 8:49–56"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "raising",
+   "note": null
+  },
+  {
+   "t": "Two blind men healed",
+   "refs": {
+    "m": [
+     "Matthew 9:27–31"
+    ]
+   },
+   "place": null,
+   "where": "Galilee",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A mute man possessed by a demon",
+   "refs": {
+    "m": [
+     "Matthew 9:32–33"
+    ]
+   },
+   "place": null,
+   "where": "Galilee",
+   "kind": "deliverance",
+   "note": null
+  },
+  {
+   "t": "A blind and mute man possessed by a demon",
+   "refs": {
+    "m": [
+     "Matthew 12:22"
+    ],
+    "l": [
+     "Luke 11:14"
+    ]
+   },
+   "place": null,
+   "where": "Galilee",
+   "kind": "deliverance",
+   "note": null
+  },
+  {
+   "t": "Five thousand fed",
+   "refs": {
+    "m": [
+     "Matthew 14:15–21"
+    ],
+    "k": [
+     "Mark 6:35–44"
+    ],
+    "l": [
+     "Luke 9:12–17"
+    ],
+    "j": [
+     "John 6:5–14"
+    ]
+   },
+   "place": "bethsaida",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "Jesus walks on the water",
+   "refs": {
+    "m": [
+     "Matthew 14:25–33"
+    ],
+    "k": [
+     "Mark 6:48–52"
+    ],
+    "j": [
+     "John 6:19–21"
+    ]
+   },
+   "place": null,
+   "where": "Sea of Galilee",
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "A Syrophoenician woman's daughter freed",
+   "refs": {
+    "m": [
+     "Matthew 15:21–28"
+    ],
+    "k": [
+     "Mark 7:24–30"
+    ]
+   },
+   "place": "tyre",
+   "where": null,
+   "kind": "deliverance",
+   "note": null
+  },
+  {
+   "t": "A deaf man with a speech impediment healed",
+   "refs": {
+    "k": [
+     "Mark 7:31–37"
+    ]
+   },
+   "place": null,
+   "where": "Decapolis",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "Four thousand fed",
+   "refs": {
+    "m": [
+     "Matthew 15:32–38"
+    ],
+    "k": [
+     "Mark 8:1–9"
+    ]
+   },
+   "place": null,
+   "where": "Decapolis",
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "A blind man healed at Bethsaida",
+   "refs": {
+    "k": [
+     "Mark 8:22–26"
+    ]
+   },
+   "place": "bethsaida",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A boy with an unclean spirit freed",
+   "refs": {
+    "m": [
+     "Matthew 17:14–18"
+    ],
+    "k": [
+     "Mark 9:17–29"
+    ],
+    "l": [
+     "Luke 9:38–43"
+    ]
+   },
+   "place": "transfiguration",
+   "where": null,
+   "kind": "deliverance",
+   "note": null
+  },
+  {
+   "t": "A coin in the fish's mouth",
+   "refs": {
+    "m": [
+     "Matthew 17:24–27"
+    ]
+   },
+   "place": "capernaum",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "A man born blind receives sight",
+   "refs": {
+    "j": [
+     "John 9:1–7"
+    ]
+   },
+   "place": "jerusalem",
+   "where": null,
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A woman bent over for eighteen years",
+   "refs": {
+    "l": [
+     "Luke 13:10–17"
+    ]
+   },
+   "place": null,
+   "where": "a synagogue",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "A man with dropsy healed",
+   "refs": {
+    "l": [
+     "Luke 14:1–4"
+    ]
+   },
+   "place": null,
+   "where": "a Pharisee's house",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "Ten lepers cleansed",
+   "refs": {
+    "l": [
+     "Luke 17:11–19"
+    ]
+   },
+   "place": null,
+   "where": "between Samaria and Galilee",
+   "kind": "healing",
+   "note": null
+  },
+  {
+   "t": "Lazarus raised",
+   "refs": {
+    "j": [
+     "John 11:1–44"
+    ]
+   },
+   "place": "bethany",
+   "where": null,
+   "kind": "raising",
+   "note": null
+  },
+  {
+   "t": "Blind Bartimaeus healed",
+   "refs": {
+    "m": [
+     "Matthew 20:29–34"
+    ],
+    "k": [
+     "Mark 10:46–52"
+    ],
+    "l": [
+     "Luke 18:35–43"
+    ]
+   },
+   "place": "jericho",
+   "where": null,
+   "kind": "healing",
+   "note": "Matthew mentions two blind men; Mark names Bartimaeus."
+  },
+  {
+   "t": "The fig tree withers",
+   "refs": {
+    "m": [
+     "Matthew 21:18–22"
+    ],
+    "k": [
+     "Mark 11:12–14",
+     "Mark 11:20–21"
+    ]
+   },
+   "place": "bethany",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  },
+  {
+   "t": "A servant's ear healed",
+   "refs": {
+    "l": [
+     "Luke 22:50–51"
+    ]
+   },
+   "place": "gethsemane",
+   "where": null,
+   "kind": "healing",
+   "note": "All four Gospels record the ear being cut off; only Luke records the healing. John names the servant Malchus (John 18:10)."
+  },
+  {
+   "t": "A second great catch of fish",
+   "refs": {
+    "j": [
+     "John 21:1–11"
+    ]
+   },
+   "place": "tabgha",
+   "where": null,
+   "kind": "nature",
+   "note": null
+  }
+ ],
+ "parables": [
+  {
+   "t": "The sower",
+   "refs": {
+    "m": [
+     "Matthew 13:3–23"
+    ],
+    "k": [
+     "Mark 4:3–20"
+    ],
+    "l": [
+     "Luke 8:5–15"
+    ]
+   }
+  },
+  {
+   "t": "Lamp under a bushel",
+   "refs": {
+    "m": [
+     "Matthew 5:14–16"
+    ],
+    "k": [
+     "Mark 4:21–22"
+    ],
+    "l": [
+     "Luke 8:16–17"
+    ]
+   }
+  },
+  {
+   "t": "Wise and foolish builders",
+   "refs": {
+    "m": [
+     "Matthew 7:24–27"
+    ],
+    "l": [
+     "Luke 6:47–49"
+    ]
+   }
+  },
+  {
+   "t": "New wine in old bottles",
+   "refs": {
+    "m": [
+     "Matthew 9:16–17"
+    ],
+    "k": [
+     "Mark 2:21–22"
+    ],
+    "l": [
+     "Luke 5:36–39"
+    ]
+   }
+  },
+  {
+   "t": "Two debtors",
+   "refs": {
+    "l": [
+     "Luke 7:41–43"
+    ]
+   }
+  },
+  {
+   "t": "Seed growing by itself",
+   "refs": {
+    "k": [
+     "Mark 4:26–29"
+    ]
+   }
+  },
+  {
+   "t": "Wheat and tares",
+   "refs": {
+    "m": [
+     "Matthew 13:24–30",
+     "Matthew 13:36–43"
+    ]
+   }
+  },
+  {
+   "t": "Mustard seed",
+   "refs": {
+    "m": [
+     "Matthew 13:31–32"
+    ],
+    "k": [
+     "Mark 4:30–32"
+    ],
+    "l": [
+     "Luke 13:18–19"
+    ]
+   }
+  },
+  {
+   "t": "Leaven",
+   "refs": {
+    "m": [
+     "Matthew 13:33"
+    ],
+    "l": [
+     "Luke 13:20–21"
+    ]
+   }
+  },
+  {
+   "t": "Hidden treasure",
+   "refs": {
+    "m": [
+     "Matthew 13:44"
+    ]
+   }
+  },
+  {
+   "t": "Pearl of great price",
+   "refs": {
+    "m": [
+     "Matthew 13:45–46"
+    ]
+   }
+  },
+  {
+   "t": "The net",
+   "refs": {
+    "m": [
+     "Matthew 13:47–50"
+    ]
+   }
+  },
+  {
+   "t": "Lost sheep",
+   "refs": {
+    "m": [
+     "Matthew 18:12–14"
+    ],
+    "l": [
+     "Luke 15:3–7"
+    ]
+   }
+  },
+  {
+   "t": "Unforgiving servant",
+   "refs": {
+    "m": [
+     "Matthew 18:23–35"
+    ]
+   }
+  },
+  {
+   "t": "Good Samaritan",
+   "refs": {
+    "l": [
+     "Luke 10:30–37"
+    ]
+   }
+  },
+  {
+   "t": "Friend at midnight",
+   "refs": {
+    "l": [
+     "Luke 11:5–8"
+    ]
+   }
+  },
+  {
+   "t": "Rich fool",
+   "refs": {
+    "l": [
+     "Luke 12:16–21"
+    ]
+   }
+  },
+  {
+   "t": "Watchful servants",
+   "refs": {
+    "l": [
+     "Luke 12:35–40"
+    ]
+   }
+  },
+  {
+   "t": "Barren fig tree",
+   "refs": {
+    "l": [
+     "Luke 13:6–9"
+    ]
+   }
+  },
+  {
+   "t": "Great supper",
+   "refs": {
+    "l": [
+     "Luke 14:16–24"
+    ]
+   }
+  },
+  {
+   "t": "Lost coin",
+   "refs": {
+    "l": [
+     "Luke 15:8–10"
+    ]
+   }
+  },
+  {
+   "t": "Prodigal son",
+   "refs": {
+    "l": [
+     "Luke 15:11–32"
+    ]
+   }
+  },
+  {
+   "t": "Unjust steward",
+   "refs": {
+    "l": [
+     "Luke 16:1–8"
+    ]
+   }
+  },
+  {
+   "t": "Rich man and Lazarus",
+   "refs": {
+    "l": [
+     "Luke 16:19–31"
+    ]
+   }
+  },
+  {
+   "t": "Persistent widow",
+   "refs": {
+    "l": [
+     "Luke 18:1–8"
+    ]
+   }
+  },
+  {
+   "t": "Pharisee and publican",
+   "refs": {
+    "l": [
+     "Luke 18:9–14"
+    ]
+   }
+  },
+  {
+   "t": "Labourers in the vineyard",
+   "refs": {
+    "m": [
+     "Matthew 20:1–16"
+    ]
+   }
+  },
+  {
+   "t": "The pounds",
+   "refs": {
+    "l": [
+     "Luke 19:11–27"
+    ]
+   }
+  },
+  {
+   "t": "Two sons",
+   "refs": {
+    "m": [
+     "Matthew 21:28–32"
+    ]
+   }
+  },
+  {
+   "t": "Wicked husbandmen",
+   "refs": {
+    "m": [
+     "Matthew 21:33–46"
+    ],
+    "k": [
+     "Mark 12:1–12"
+    ],
+    "l": [
+     "Luke 20:9–19"
+    ]
+   }
+  },
+  {
+   "t": "Marriage of the king's son",
+   "refs": {
+    "m": [
+     "Matthew 22:1–14"
+    ]
+   }
+  },
+  {
+   "t": "Budding fig tree",
+   "refs": {
+    "m": [
+     "Matthew 24:32–35"
+    ],
+    "k": [
+     "Mark 13:28–31"
+    ],
+    "l": [
+     "Luke 21:29–33"
+    ]
+   }
+  },
+  {
+   "t": "Ten virgins",
+   "refs": {
+    "m": [
+     "Matthew 25:1–13"
+    ]
+   }
+  },
+  {
+   "t": "The talents",
+   "refs": {
+    "m": [
+     "Matthew 25:14–30"
+    ]
+   }
+  },
+  {
+   "t": "Sheep and goats",
+   "refs": {
+    "m": [
+     "Matthew 25:31–46"
+    ]
+   }
+  }
+ ]
+}

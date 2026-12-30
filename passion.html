@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passion Week Day by Day: Map and Timeline | VizBible</title>
+<meta name="description" content="Jesus' last week day by day, from Palm Sunday to the resurrection, on a sketch map of Jerusalem with the references in all four Gospels.">
+<link rel="canonical" href="https://vizbible.com/passion.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VizBible">
+<meta property="og:title" content="Passion Week, day by day"><meta property="og:description" content="Jesus' last week day by day, from Palm Sunday to the resurrection, on a sketch map of Jerusalem with the references in all four Gospels.">
+<meta property="og:url" content="https://vizbible.com/passion.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://vizbible.com/assets/og/passion.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=71fb8938">
+<link rel="stylesheet" href="assets/features.css?v=77e31841">
+<style>
+.days { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 10px; scrollbar-width: thin; }
+.days button { flex: 1 0 auto; min-width: 84px; font: 600 14px/1.2 var(--sans); padding: 10px 10px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.days button small { display: block; font-weight: 500; font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.days button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.days button[aria-pressed="true"] small { color: inherit; opacity: .85; }
+.pw { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 880px) { .pw { grid-template-columns: 1fr; } }
+.mapbox { position: sticky; top: 70px; padding: 0; overflow: hidden; }
+@media (max-width: 880px) { .mapbox { position: static; } }
+#jmap { display: block; width: 100%; height: auto; background: var(--bg); }
+#jmap .ridge { fill: color-mix(in srgb, var(--j6) 14%, transparent); }
+#jmap .valley { fill: none; stroke: color-mix(in srgb, var(--j2) 45%, transparent); stroke-width: 6; stroke-linecap: round; }
+#jmap .wall { fill: color-mix(in srgb, var(--ink) 6%, transparent); stroke: var(--muted); stroke-width: 2; stroke-dasharray: 2 0; }
+#jmap .tmount { fill: color-mix(in srgb, var(--gold) 22%, transparent); stroke: var(--gold); stroke-width: 1.5; }
+#jmap .lbl { font: 600 19px var(--sans); fill: var(--muted); }
+#jmap .road { fill: none; stroke: var(--line); stroke-width: 3; stroke-dasharray: 2 6; stroke-linecap: round; }
+#jmap .lbl.it { font-style: italic; font-weight: 500; }
+#jmap .route { fill: none; stroke: var(--j4); stroke-width: 3.5; stroke-dasharray: 8 6; stroke-linecap: round; stroke-linejoin: round; }
+#jmap .pin circle { fill: var(--panel); stroke: var(--muted); stroke-width: 2; }
+#jmap .pin text { font: 600 20px var(--sans); fill: var(--muted); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+#jmap .pin.on circle { fill: var(--j4); stroke: var(--panel); stroke-width: 2.5; }
+#jmap .pin.on text { fill: var(--ink); }
+#jmap .pin.hl circle { r: 13; fill: var(--accent); }
+#jmap .pin { cursor: pointer; }
+.mapcap { padding: 8px 14px 10px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+.daypanel h2 { margin: 0 0 4px; font-size: 26px; }
+.daypanel .sum { color: var(--muted); margin: 0 0 8px; font-size: 16.5px; }
+.ev { list-style: none; padding: 0; margin: 12px 0 0; }
+.ev li { border-top: 1px solid var(--line); padding: 10px 4px; cursor: pointer; border-radius: 6px; }
+.ev li:hover, .ev li.hl { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.ev h3 { font: 600 16px/1.3 var(--sans); margin: 0 0 4px; display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+.ev h3 .where { font-weight: 500; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.daynav { display: flex; justify-content: space-between; margin-top: 12px; gap: 8px; }
+.pnote { font-size: 13.5px; color: var(--muted); margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+<main id="main" class="fpage">
+<header class="fhead">
+  <h1>Passion Week, day by day</h1>
+  <p>From the supper at Bethany to the empty tomb: where Jesus went each day of his last week, and where each Gospel tells it.</p>
+</header>
+<div class="ftools"><div class="transsw"></div></div>
+<nav class="days" id="days" aria-label="Days of the week"></nav>
+<div class="pw">
+  <div class="panel mapbox">
+    <svg id="jmap" viewBox="0 0 960 700" role="img" aria-label="Sketch map of Jerusalem and the Mount of Olives with the places of Passion Week"></svg>
+    <div class="mapcap">Sketch map, not to exact scale: Bethany is drawn closer than it is (John 11:18, about fifteen furlongs). City walls are approximate for AD 30. Several sites are traditional; tap a place for details.</div>
+  </div>
+  <section class="panel daypanel" id="day" aria-live="polite"></section>
+</div>
+<div class="fnote">
+  <p><b>How the days are counted.</b> This follows the traditional reading: Jesus enters Jerusalem on Sunday and is crucified on Friday. Some scholars place the crucifixion on Thursday or Wednesday, and the year is usually given as AD 30 or 33. Jewish days began at sunset, so the Last Supper, the arrest and the trials all fall within the same Jewish day as the crucifixion.</p>
+  <p><b>Where the Gospels differ in order.</b> Matthew tells the clearing of the temple straight after the entry; Mark places it on the next day (Mark 11:11–15), which is followed here. John dates the anointing at Bethany six days before the Passover; Matthew and Mark tell it later in the week. Mark 16:9–20 is not in the earliest surviving manuscripts.</p>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/site.js?v=2f90ed2e"></script>
+<script src="assets/verses.js?v=498be3e8"></script>
+<script src="assets/passion.js?v=f320fe0c"></script>
+</body>
+</html>

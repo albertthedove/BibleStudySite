@@ -1,0 +1,320 @@
+{
+ "patmos": {
+  "n": "Patmos",
+  "m": "Patmos, Greece",
+  "ll": [
+   37.31,
+   26.55
+  ],
+  "ref": "Rev 1:9-11",
+  "v": {
+   "ref": "Revelation 1:9–11",
+   "kjv": "I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ. I was in the Spirit on the Lord’s day, and heard behind me a great voice, as of a trumpet, Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.",
+   "web": "I John, your brother and partner with you in the oppression, Kingdom, and perseverance in Christ Jesus, was on the isle that is called Patmos because of God’s Word and the testimony of Jesus Christ. I was in the Spirit on the Lord’s day, and I heard behind me a loud voice, like a trumpet saying, “What you see, write in a book and send to the seven assemblies: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and to Laodicea.”"
+  }
+ },
+ "churches": [
+  {
+   "id": "ephesus",
+   "n": "Ephesus",
+   "m": "Selçuk (ruins of Efes), Türkiye",
+   "ll": [
+    37.941,
+    27.341
+   ],
+   "ref": "Revelation 2:1–7",
+   "christ": {
+    "ref": "Revelation 2:1",
+    "kjv": "Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks;",
+    "web": "“To the angel of the assembly in Ephesus write: “He who holds the seven stars in his right hand, he who walks among the seven golden lamp stands says these things:””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 2:2–3",
+     "kjv": "I know thy works, and thy labour, and thy patience, and how thou canst not bear them which are evil: and thou hast tried them which say they are apostles, and are not, and hast found them liars: And hast borne, and hast patience, and for my name’s sake hast laboured, and hast not fainted.",
+     "web": "“I know your works, and your toil and perseverance, and that you can’t tolerate evil men, and have tested those who call themselves apostles, and they are not, and found them false. You have perseverance and have endured for my name’s sake, and have not grown weary.”"
+    },
+    {
+     "ref": "Revelation 2:6",
+     "kjv": "But this thou hast, that thou hatest the deeds of the Nicolaitans, which I also hate.",
+     "web": "But this you have, that you hate the works of the Nicolaitans, which I also hate."
+    }
+   ],
+   "against": [
+    {
+     "ref": "Revelation 2:4",
+     "kjv": "Nevertheless I have somewhat against thee, because thou hast left thy first love.",
+     "web": "But I have this against you, that you left your first love."
+    }
+   ],
+   "counsel": [
+    {
+     "ref": "Revelation 2:5",
+     "kjv": "Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly, and will remove thy candlestick out of his place, except thou repent.",
+     "web": "Remember therefore from where you have fallen, and repent and do the first works; or else I am coming to you swiftly, and will move your lamp stand out of its place, unless you repent."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 2:7",
+     "kjv": "He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life, which is in the midst of the paradise of God.",
+     "web": "He who has an ear, let him hear what the Spirit says to the assemblies. To him who overcomes I will give to eat from the tree of life, which is in the Paradise of my God."
+    }
+   ],
+   "also": "Paul spent over two years here (Acts 19:8–10) and wrote Ephesians to the church.",
+   "link": "paulmap.html?city=ephesus"
+  },
+  {
+   "id": "smyrna",
+   "n": "Smyrna",
+   "m": "İzmir, Türkiye",
+   "ll": [
+    38.419,
+    27.139
+   ],
+   "ref": "Revelation 2:8–11",
+   "christ": {
+    "ref": "Revelation 2:8",
+    "kjv": "And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;",
+    "web": "“To the angel of the assembly in Smyrna write: “The first and the last, who was dead, and has come to life says these things:””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 2:9",
+     "kjv": "I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.",
+     "web": "“I know your works, oppression, and your poverty (but you are rich), and the blasphemy of those who say they are Jews, and they are not, but are a synagogue of Satan.”"
+    }
+   ],
+   "against": [],
+   "counsel": [
+    {
+     "ref": "Revelation 2:10",
+     "kjv": "Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.",
+     "web": "Don’t be afraid of the things which you are about to suffer. Behold, the devil is about to throw some of you into prison, that you may be tested; and you will have oppression for ten days. Be faithful to death, and I will give you the crown of life."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 2:11",
+     "kjv": "He that hath an ear, let him hear what the Spirit saith unto the churches; He that overcometh shall not be hurt of the second death.",
+     "web": "He who has an ear, let him hear what the Spirit says to the assemblies. He who overcomes won’t be harmed by the second death."
+    }
+   ],
+   "also": null,
+   "link": null
+  },
+  {
+   "id": "pergamos",
+   "n": "Pergamos",
+   "m": "Bergama, Türkiye",
+   "ll": [
+    39.131,
+    27.184
+   ],
+   "ref": "Revelation 2:12–17",
+   "christ": {
+    "ref": "Revelation 2:12",
+    "kjv": "And to the angel of the church in Pergamos write; These things saith he which hath the sharp sword with two edges;",
+    "web": "“To the angel of the assembly in Pergamum write: “He who has the sharp two-edged sword says these things:””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 2:13",
+     "kjv": "I know thy works, and where thou dwellest, even where Satan’s seat is: and thou holdest fast my name, and hast not denied my faith, even in those days wherein Antipas was my faithful martyr, who was slain among you, where Satan dwelleth.",
+     "web": "“I know your works and where you dwell, where Satan’s throne is. You hold firmly to my name, and didn’t deny my faith in the days of Antipas my witness, my faithful one, who was killed among you, where Satan dwells.”"
+    }
+   ],
+   "against": [
+    {
+     "ref": "Revelation 2:14–15",
+     "kjv": "But I have a few things against thee, because thou hast there them that hold the doctrine of Balaam, who taught Balac to cast a stumblingblock before the children of Israel, to eat things sacrificed unto idols, and to commit fornication. So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate.",
+     "web": "But I have a few things against you, because you have there some who hold the teaching of Balaam, who taught Balak to throw a stumbling block before the children of Israel, to eat things sacrificed to idols, and to commit sexual immorality. So you also have some who hold to the teaching of the Nicolaitans likewise."
+    }
+   ],
+   "counsel": [
+    {
+     "ref": "Revelation 2:16",
+     "kjv": "Repent; or else I will come unto thee quickly, and will fight against them with the sword of my mouth.",
+     "web": "Repent therefore, or else I am coming to you quickly, and I will make war against them with the sword of my mouth."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 2:17",
+     "kjv": "He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and in the stone a new name written, which no man knoweth saving he that receiveth it.",
+     "web": "He who has an ear, let him hear what the Spirit says to the assemblies. To him who overcomes, to him I will give of the hidden manna, and I will give him a white stone, and on the stone a new name written, which no one knows but he who receives it."
+    }
+   ],
+   "also": null,
+   "link": null
+  },
+  {
+   "id": "thyatira",
+   "n": "Thyatira",
+   "m": "Akhisar, Türkiye",
+   "ll": [
+    38.918,
+    27.84
+   ],
+   "ref": "Revelation 2:18–29",
+   "christ": {
+    "ref": "Revelation 2:18",
+    "kjv": "And unto the angel of the church in Thyatira write; These things saith the Son of God, who hath his eyes like unto a flame of fire, and his feet are like fine brass;",
+    "web": "“To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 2:19",
+     "kjv": "I know thy works, and charity, and service, and faith, and thy patience, and thy works; and the last to be more than the first.",
+     "web": "“I know your works, your love, faith, service, patient endurance, and that your last works are more than the first.”"
+    }
+   ],
+   "against": [
+    {
+     "ref": "Revelation 2:20",
+     "kjv": "Notwithstanding I have a few things against thee, because thou sufferest that woman Jezebel, which calleth herself a prophetess, to teach and to seduce my servants to commit fornication, and to eat things sacrificed unto idols.",
+     "web": "But I have this against you, that you tolerate your woman, Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality, and to eat things sacrificed to idols."
+    }
+   ],
+   "counsel": [
+    {
+     "ref": "Revelation 2:24–25",
+     "kjv": "But unto you I say, and unto the rest in Thyatira, as many as have not this doctrine, and which have not known the depths of Satan, as they speak; I will put upon you none other burden. But that which ye have already hold fast till I come.",
+     "web": "But to you I say, to the rest who are in Thyatira, as many as don’t have this teaching, who don’t know what some call ‘the deep things of Satan,’ to you I say, I am not putting any other burden on you. Nevertheless, hold that which you have firmly until I come."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 2:26–28",
+     "kjv": "And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations: And he shall rule them with a rod of iron; as the vessels of a potter shall they be broken to shivers: even as I received of my Father. And I will give him the morning star.",
+     "web": "He who overcomes, and he who keeps my works to the end, to him I will give authority over the nations. He will rule them with a rod of iron, shattering them like clay pots; as I also have received of my Father: and I will give him the morning star."
+    }
+   ],
+   "also": "Lydia, Paul's first convert in Europe, was a seller of purple from Thyatira (Acts 16:14).",
+   "link": null
+  },
+  {
+   "id": "sardis",
+   "n": "Sardis",
+   "m": "Sart, near Salihli, Türkiye",
+   "ll": [
+    38.488,
+    28.04
+   ],
+   "ref": "Revelation 3:1–6",
+   "christ": {
+    "ref": "Revelation 3:1",
+    "kjv": "And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.",
+    "web": "“And to the angel of the assembly in Sardis write: “He who has the seven Spirits of God, and the seven stars says these things: “I know your works, that you have a reputation of being alive, but you are dead.”””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 3:4",
+     "kjv": "Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with me in white: for they are worthy.",
+     "web": "Nevertheless you have a few names in Sardis that didn’t defile their garments. They will walk with me in white, for they are worthy."
+    }
+   ],
+   "against": [
+    {
+     "ref": "Revelation 3:2",
+     "kjv": "Be watchful, and strengthen the things which remain, that are ready to die: for I have not found thy works perfect before God.",
+     "web": "Wake up, and keep the things that remain, which you were about to throw away, for I have found no works of yours perfected before my God."
+    }
+   ],
+   "counsel": [
+    {
+     "ref": "Revelation 3:3",
+     "kjv": "Remember therefore how thou hast received and heard, and hold fast, and repent. If therefore thou shalt not watch, I will come on thee as a thief, and thou shalt not know what hour I will come upon thee.",
+     "web": "Remember therefore how you have received and heard. Keep it and repent. If therefore you won’t watch, I will come as a thief, and you won’t know what hour I will come upon you."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 3:5",
+     "kjv": "He that overcometh, the same shall be clothed in white raiment; and I will not blot out his name out of the book of life, but I will confess his name before my Father, and before his angels.",
+     "web": "He who overcomes will be arrayed in white garments, and I will in no way blot his name out of the book of life, and I will confess his name before my Father, and before his angels."
+    }
+   ],
+   "also": null,
+   "link": null
+  },
+  {
+   "id": "philadelphia",
+   "n": "Philadelphia",
+   "m": "Alaşehir, Türkiye",
+   "ll": [
+    38.35,
+    28.517
+   ],
+   "ref": "Revelation 3:7–13",
+   "christ": {
+    "ref": "Revelation 3:7",
+    "kjv": "And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;",
+    "web": "“To the angel of the assembly in Philadelphia write: “He who is holy, he who is true, he who has the key of David, he who opens and no one can shut, and who shuts and no one opens, says these things:””"
+   },
+   "praise": [
+    {
+     "ref": "Revelation 3:8",
+     "kjv": "I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.",
+     "web": "“I know your works (behold, I have set before you an open door, which no one can shut), that you have a little power, and kept my word, and didn’t deny my name.”"
+    }
+   ],
+   "against": [],
+   "counsel": [
+    {
+     "ref": "Revelation 3:11",
+     "kjv": "Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.",
+     "web": "I am coming quickly! Hold firmly that which you have, so that no one takes your crown."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 3:12",
+     "kjv": "Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.",
+     "web": "He who overcomes, I will make him a pillar in the temple of my God, and he will go out from there no more. I will write on him the name of my God and the name of the city of my God, the new Jerusalem, which comes down out of heaven from my God, and my own new name."
+    }
+   ],
+   "also": null,
+   "link": null
+  },
+  {
+   "id": "laodicea",
+   "n": "Laodicea",
+   "m": "near Denizli, Türkiye",
+   "ll": [
+    37.836,
+    29.108
+   ],
+   "ref": "Revelation 3:14–22",
+   "christ": {
+    "ref": "Revelation 3:14",
+    "kjv": "And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;",
+    "web": "“To the angel of the assembly in Laodicea write: “The Amen, the Faithful and True Witness, the Beginning of God’s creation, says these things:””"
+   },
+   "praise": [],
+   "against": [
+    {
+     "ref": "Revelation 3:15–17",
+     "kjv": "I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth. Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:",
+     "web": "“I know your works, that you are neither cold nor hot. I wish you were cold or hot. So, because you are lukewarm, and neither hot nor cold, I will vomit you out of my mouth. Because you say, ‘I am rich, and have gotten riches, and have need of nothing;’ and don’t know that you are the wretched one, miserable, poor, blind, and naked;”"
+    }
+   ],
+   "counsel": [
+    {
+     "ref": "Revelation 3:18–20",
+     "kjv": "I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see. As many as I love, I rebuke and chasten: be zealous therefore, and repent. Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
+     "web": "I counsel you to buy from me gold refined by fire, that you may become rich; and white garments, that you may clothe yourself, and that the shame of your nakedness may not be revealed; and eye salve to anoint your eyes, that you may see. As many as I love, I reprove and chasten. Be zealous therefore, and repent. Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him, and will dine with him, and he with me."
+    }
+   ],
+   "promise": [
+    {
+     "ref": "Revelation 3:21",
+     "kjv": "To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.",
+     "web": "He who overcomes, I will give to him to sit down with me on my throne, as I also overcame, and sat down with my Father on his throne."
+    }
+   ],
+   "also": "Paul asked that his letter to Colossae also be read at Laodicea (Colossians 4:16).",
+   "link": "paulmap.html?city=laodicea"
+  }
+ ]
+}

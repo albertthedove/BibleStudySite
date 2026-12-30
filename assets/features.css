@@ -1,0 +1,35 @@
+/* Shared styles for the Life of Jesus, seven churches and covenant pages */
+:root { --gm: var(--j5); --gk: var(--j4); --gl: var(--j2); --gj: var(--j1); }
+html:not([data-trans="web"]) .t-web, html[data-trans="web"] .t-kjv { display: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.fpage { max-width: 1120px; margin: 0 auto; padding: 0 16px 56px; }
+.fhead { text-align: center; padding: 30px 0 14px; }
+.fhead h1 { font-size: clamp(28px, 5vw, 42px); margin: 0 0 8px; }
+.fhead p { color: var(--muted); font-size: 17px; max-width: 700px; margin: 0 auto; }
+.ftools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin: 14px 0 18px; }
+.chips, .transsw { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.chips button, .transsw button { font: 600 13.5px/1 var(--sans); padding: 9px 13px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; min-height: 38px; }
+.chips button[aria-pressed="true"], .transsw button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.transsw { gap: 0; }
+.transsw button:first-child { border-radius: 999px 0 0 999px; }
+.transsw button:last-child { border-radius: 0 999px 999px 0; margin-left: -1.5px; }
+.vq { margin: 10px 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); border-radius: 0 8px 8px 0; }
+.vq p { margin: 0 0 4px; font-family: var(--serif); font-size: 17px; line-height: 1.5; }
+.vq footer { font-size: 13px; color: var(--muted); }
+.vq .tl { font-size: 11px; letter-spacing: .05em; margin-left: 4px; }
+.ref { color: var(--accent); text-decoration: none; border-bottom: 1px dotted currentColor; white-space: nowrap; }
+.ref:hover { border-bottom-style: solid; }
+.gd { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--line); margin-right: 4px; vertical-align: middle; }
+.gd.on.g-m { background: var(--gm); border-color: var(--gm); } .gd.on.g-k { background: var(--gk); border-color: var(--gk); }
+.gd.on.g-l { background: var(--gl); border-color: var(--gl); } .gd.on.g-j { background: var(--gj); border-color: var(--gj); }
+.gr { display: block; margin: 3px 0; font-size: 14.5px; }
+.gr b { display: inline-block; min-width: 70px; font-weight: 600; }
+.gr.g-m b { color: var(--gm); } .gr.g-k b { color: var(--gk); } .gr.g-l b { color: var(--gl); } .gr.g-j b { color: var(--gj); }
+.fnote { color: var(--muted); font-size: 14.5px; max-width: 760px; margin: 22px auto 0; }
+.fnote p { margin: 6px 0; }
+.small { font-size: 13.5px; color: var(--muted); }
+.badge { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.legendrow { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; font-size: 13.5px; color: var(--muted); margin: 6px 0 12px; }
+.legendrow span { display: inline-flex; align-items: center; gap: 6px; }
+@media print { .ftools, .transsw { display: none; } }
